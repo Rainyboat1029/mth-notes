@@ -105,7 +105,9 @@ nav:
       - "Lecture 9 · 中值定理与洛必达": mth026/lecture09.md
       - "Lecture 10 · 反导数与定积分": mth026/lecture10.md
       - "Lecture 11 · 微积分基本定理": mth026/lecture11.md
+      - "Lecture 12 · 积分中值定理与积分技巧": mth026/lecture12.md
       - 期中复习（L1–L6）: mth026/midterm-review.md
+      - 期末复习（L1–L12）: mth026/final-review.md
       - 极限的严谨定义: mth026/concept-limits.md
       - 练习:
           - 基础卷 · Week 1–6: mth026/practice-basic.md
@@ -123,6 +125,7 @@ nav:
       - "Lecture 9 · §2.9 维数与秩": mth028/lecture09.md
       - "Lecture 10 · §3.1 行列式入门": mth028/lecture10.md
       - "Lecture 11 · §3.2 行列式的性质": mth028/lecture11.md
+      - "Lecture 12 · §5.1–5.2 特征值与相似": mth028/lecture12.md
       - 期中复习（L1–L8）: mth028/midterm-review.md
       - 练习:
           - 基础卷 · Week 1–8: mth028/practice-basic.md

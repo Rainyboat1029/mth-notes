@@ -3,18 +3,47 @@
 """把 CollegeFiles 里的讲义 / 复习 / 练习搬进 docs/。
 
 只做三件事：
-1. 复制 markdown 正文（不改内容，只换文件名）；
+1. 复制 markdown 正文（不改内容，只换文件名，并把站内不存在的 PDF/作业链接降级为纯文本）；
 2. 复制四份答题卡，并在 </body> 前追加一个「查看解析」悬浮按钮；
 3. 生成练习页（iframe 嵌入答题卡 + 工具栏）。
 
 用法：python tools/sync_content.py
 """
 from pathlib import Path
+import os
+import re
 import sys
 
-SRC = Path(r"C:\Users\81578\iCloudDrive\CollegeFiles")
+
+def find_src() -> Path:
+    """定位 CollegeFiles：优先环境变量，其次 Windows / macOS 的常见位置。"""
+    env = os.environ.get("MTH_NOTES_SRC")
+    if env:
+        return Path(env).expanduser()
+    home = Path.home()
+    candidates = [
+        Path(r"C:\Users\81578\iCloudDrive\CollegeFiles"),
+        home / "Library/Mobile Documents/com~apple~CloudDocs/CollegeFiles",
+        home / "Documents/CollegeFiles",
+    ]
+    for c in candidates:
+        if c.is_dir():
+            return c
+    sys.exit(
+        "找不到 CollegeFiles，请用环境变量指定："
+        "MTH_NOTES_SRC=/path/to/CollegeFiles python tools/sync_content.py"
+    )
+
+
+SRC = find_src()
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
+
+
+def write_crlf(path: Path, text: str) -> None:
+    """统一按 CRLF 写入，和仓库里既有的生成文件保持一致。"""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(text.replace("\r\n", "\n").replace("\n", "\r\n").encode("utf-8"))
 
 # ---------- 讲义与练习：源文件 -> 目标路径 ----------
 NOTES = [
@@ -30,6 +59,8 @@ NOTES = [
     ("MTH026-Calculus/calculus-lecture9-notes.md", "mth026/lecture09.md"),
     ("MTH026-Calculus/calculus-lecture10-notes.md", "mth026/lecture10.md"),
     ("MTH026-Calculus/calculus-lecture11-notes.md", "mth026/lecture11.md"),
+    ("MTH026-Calculus/calculus-lecture12-notes.md", "mth026/lecture12.md"),
+    ("MTH026-Calculus/calculus-final-review-notes.md", "mth026/final-review.md"),
     ("MTH026-Calculus/midterm-review-notes.md", "mth026/midterm-review.md"),
     ("MTH026-Calculus/核心概念解析：从“直观极限”到“严谨定义”的逻辑跨越.md", "mth026/concept-limits.md"),
     ("MTH026-Calculus/mth026-week1-6-practice-questions.md", "mth026/practice-basic-questions.md"),
@@ -48,6 +79,7 @@ NOTES = [
     ("MTH028-LinearAlgebra/mth028-lecture9-notes.md", "mth028/lecture09.md"),
     ("MTH028-LinearAlgebra/mth028-lecture10-notes-v2.md", "mth028/lecture10.md"),
     ("MTH028-LinearAlgebra/mth028-lecture11-notes.md", "mth028/lecture11.md"),
+    ("MTH028-LinearAlgebra/mth028-lecture12-notes.md", "mth028/lecture12.md"),
     ("MTH028-LinearAlgebra/mth028-midterm-review-notes.md", "mth028/midterm-review.md"),
     ("MTH028-LinearAlgebra/mth028-week1-8-practice-questions.md", "mth028/practice-basic-questions.md"),
     ("MTH028-LinearAlgebra/mth028-week1-8-practice-solutions.md", "mth028/practice-basic-solutions.md"),
@@ -65,9 +97,35 @@ LINK_FIXES = [
     ("[Assignment 11 解析](calculus-assignment11-answer.md)", "Assignment 11 解析"),
     ("[第 11 课课件](<Lecture 11 - Section 3.2.pdf>)", "第 11 课课件"),
     ("[Weekly Assignment 10 解析](mth028-assignment10-answer.md)", "Weekly Assignment 10 解析"),
+    # 第 12 课
+    ("[Lecture 12 课件](<Lecture 12 with solutions.pdf>)", "Lecture 12 课件"),
+    ("[Assignment 12 解析](calculus-assignment12-answer.md)", "Assignment 12 解析"),
+    ("[第 12 课课件](<Lecture 12 - Sections 5.1 and 5.2.pdf>)", "第 12 课课件"),
+    ("[Weekly Assignment 11](mth028-assignment11-answer.md)", "Weekly Assignment 11"),
+    # 站内已有页面：指向源文件的链接改成站内地址
+    ("[期中复习笔记](midterm-review-notes.md)", "[期中复习笔记](../midterm-review/)"),
+    # 站内没有的资料目录
+    ("[分类题与解析目录](026PracticeQuiz/)", "分类题与解析目录"),
     # 站内已有的笔记：换成能点的站内链接
     ("[余子式展开](mth028-lecture10-notes-v2.md)", "[余子式展开](../lecture10/)"),
 ]
+
+# 指向站内不存在文件的相对链接（课件 PDF、作业解析 .md）：降级成纯文本。
+DEAD_LINK_RE = re.compile(r"\[([^\]]+)\]\((?:<([^>]+)>|([^)\s]+))\)")
+
+
+def degrade_dead_links(text: str) -> str:
+    def repl(m: "re.Match[str]") -> str:
+        label = m.group(1)
+        target = m.group(2) or m.group(3) or ""
+        if target.startswith(("#", "http://", "https://", "mailto:")):
+            return m.group(0)
+        path = target.split("#", 1)[0].split("?", 1)[0]
+        if path.lower().endswith((".pdf", ".md")):
+            return label
+        return m.group(0)
+
+    return DEAD_LINK_RE.sub(repl, text)
 
 # ---------- 答题卡：源文件 -> (目标路径, 解析页相对地址) ----------
 CARDS = [
@@ -129,13 +187,13 @@ def copy_notes() -> int:
         if not s.is_file():
             sys.exit(f"缺少源文件: {s}")
         d = DOCS / dst
-        d.parent.mkdir(parents=True, exist_ok=True)
         text = s.read_text(encoding="utf-8")
         for old, new in LINK_FIXES:
             text = text.replace(old, new)
+        text = degrade_dead_links(text)
         if not text.endswith("\n"):
             text += "\n"
-        d.write_text(text, encoding="utf-8")
+        write_crlf(d, text)
         n += 1
     return n
 
@@ -153,8 +211,7 @@ def copy_cards() -> int:
         else:
             html += inject
         d = DOCS / dst
-        d.parent.mkdir(parents=True, exist_ok=True)
-        d.write_text(html, encoding="utf-8")
+        write_crlf(d, html)
         n += 1
     return n
 
@@ -162,8 +219,7 @@ def copy_cards() -> int:
 def write_practice() -> int:
     for p in PRACTICE:
         d = DOCS / p["course"] / (p["slug"] + ".md")
-        d.parent.mkdir(parents=True, exist_ok=True)
-        d.write_text(PAGE.format(**p), encoding="utf-8")
+        write_crlf(d, PAGE.format(**p))
     return len(PRACTICE)
 
 

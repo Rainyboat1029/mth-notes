@@ -1,6 +1,6 @@
 <div class="hero">
   <h1>微积分 · Calculus</h1>
-  <p class="lede">MTH026 · 覆盖 Chapter 1–5（函数、极限、导数、导数应用、积分）</p>
+  <p class="lede">MTH026 · 覆盖 Chapter 1–7（函数、极限、导数、导数应用、积分与积分技巧）</p>
 </div>
 
 ## 讲义
@@ -61,11 +61,22 @@
     <span class="lec-body"><strong>微积分基本定理</strong><em>Ch.5 · 第一/第二基本定理、定积分换元</em></span>
     <span class="lec-arrow">→</span>
   </a>
+  <a class="lec" href="lecture12/">
+    <span class="lec-no">12</span>
+    <span class="lec-body"><strong>积分中值定理与积分技巧</strong><em>§5.5 · 平均值、积分中值定理、对称性；§7.1–7.2 换元与分部积分</em></span>
+    <span class="lec-arrow">→</span>
+  </a>
 </div>
 
 ## 复习与专题
 
 <div class="card-grid">
+  <a class="ncard" href="final-review/">
+    <span class="ncard-badge">FINAL</span>
+    <h3>期末复习笔记</h3>
+    <p>Lectures 1–12 全知识点串联：定义、定理、典型题与错题回练。</p>
+    <span class="ncard-cta">打开 →</span>
+  </a>
   <a class="ncard" href="midterm-review/">
     <span class="ncard-badge">REVIEW</span>
     <h3>期中复习笔记</h3>

@@ -8,10 +8,10 @@ MTH026 微积分 / MTH028 线性代数的个人笔记站，MkDocs Material 构�
 
 ```
 mkdocs.yml               站点配置（导航、主题、pymdownx.arithmatex + KaTeX）
-tools/sync_content.py     从 CollegeFiles 同步讲义到 docs/（不改正文，只改名 + 给答题卡加悬浮按钮）
+tools/sync_content.py     从 CollegeFiles 同步讲义到 docs/（不改正文，只改名 + 清死链 + 给答题卡加悬浮按钮）
 docs/                    站点内容
   index.md               首页
-  mth026/ mth028/        课程页、讲义、期中复习、练习题与解析
+  mth026/ mth028/        课程页、讲义、期中/期末复习、练习题与解析
   cards/                 四份答题卡（自包含 HTML，内联 KaTeX 字体）
   javascripts/katex/     本地 KaTeX 0.16.9（离线可用，596 KB）
   stylesheets/extra.css  主题样式
@@ -19,7 +19,11 @@ docs/                    站点内容
 
 ## 更新流程
 
-笔记源文件在 `C:\Users\81578\Documents\CollegeFiles`，站点内容是从那里拷过来的。
+笔记源文件在 iCloud Drive 的 `CollegeFiles`（Windows 上是 `C:\Users\81578\iCloudDrive\CollegeFiles`，macOS 上是 `~/Library/Mobile Documents/com~apple~CloudDocs/CollegeFiles`）。脚本会自动查找这两个位置；放在别处时用环境变量指定：
+
+```bash
+MTH_NOTES_SRC=/path/to/CollegeFiles python tools/sync_content.py
+```
 
 ```bash
 python tools/sync_content.py    # 从 CollegeFiles 同步到 docs/

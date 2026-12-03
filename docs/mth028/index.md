@@ -1,6 +1,6 @@
 <div class="hero">
   <h1>线性代数 · Linear Algebra</h1>
-  <p class="lede">MTH028 · 覆盖 §1.1–§2.9（方程组、矩阵、子空间、维数与秩）</p>
+  <p class="lede">MTH028 · 覆盖 §1.1–§5.2（方程组、矩阵、子空间、行列式、特征值）</p>
 </div>
 
 ## 讲义
@@ -59,6 +59,11 @@
   <a class="lec" href="lecture11/">
     <span class="lec-no">11</span>
     <span class="lec-body"><strong>§3.2 行列式的性质</strong><em>行变换的影响、乘性与可逆性、平行四边形面积</em></span>
+    <span class="lec-arrow">→</span>
+  </a>
+  <a class="lec" href="lecture12/">
+    <span class="lec-no">12</span>
+    <span class="lec-body"><strong>§5.1–5.2 特征值与相似</strong><em>特征向量、特征空间、特征方程与相似矩阵</em></span>
     <span class="lec-arrow">→</span>
   </a>
 </div>
