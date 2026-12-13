@@ -81,6 +81,7 @@ NOTES = [
     ("MTH028-LinearAlgebra/mth028-lecture11-notes.md", "mth028/lecture11.md"),
     ("MTH028-LinearAlgebra/mth028-lecture12-notes.md", "mth028/lecture12.md"),
     ("MTH028-LinearAlgebra/mth028-midterm-review-notes.md", "mth028/midterm-review.md"),
+    ("MTH028-LinearAlgebra/mth028-final-review-notes.md", "mth028/final-review.md"),
     ("MTH028-LinearAlgebra/mth028-week1-8-practice-questions.md", "mth028/practice-basic-questions.md"),
     ("MTH028-LinearAlgebra/mth028-week1-8-practice-solutions.md", "mth028/practice-basic-solutions.md"),
     ("MTH028-LinearAlgebra/mth028-week1-8-advanced-questions.md", "mth028/practice-advanced-questions.md"),
@@ -108,6 +109,19 @@ LINK_FIXES = [
     ("[分类题与解析目录](026PracticeQuiz/)", "分类题与解析目录"),
     # 站内已有的笔记：换成能点的站内链接
     ("[余子式展开](mth028-lecture10-notes-v2.md)", "[余子式展开](../lecture10/)"),
+    # 期末复习笔记：课程资料索引指向站内讲义页
+    ("[§1.1](mth028-lecture1-notes-v2.md)", "[§1.1](../lecture01/)"),
+    ("[§1.2](mth028-lecture2-notes-v2.md)", "[§1.2](../lecture02/)"),
+    ("[§1.3–1.4](mth028-lecture3-notes-v2.md)", "[§1.3–1.4](../lecture03/)"),
+    ("[§1.5、1.7](mth028-lecture4-notes.md)", "[§1.5、1.7](../lecture04/)"),
+    ("[§1.8–1.9](mth028-lecture5-notes.md)", "[§1.8–1.9](../lecture05/)"),
+    ("[§2.1–2.2](mth028-lecture6-notes.md)", "[§2.1–2.2](../lecture06/)"),
+    ("[§2.2–2.3](mth028-lecture7-notes.md)", "[§2.2–2.3](../lecture07/)"),
+    ("[§2.8](mth028-lecture8-notes.md)", "[§2.8](../lecture08/)"),
+    ("[§2.9](mth028-lecture9-notes.md)", "[§2.9](../lecture09/)"),
+    ("[§3.1](mth028-lecture10-notes-v2.md)", "[§3.1](../lecture10/)"),
+    ("[§3.2](mth028-lecture11-notes.md)", "[§3.2](../lecture11/)"),
+    ("[§5.1–5.2](mth028-lecture12-notes.md)", "[§5.1–5.2](../lecture12/)"),
 ]
 
 # 指向站内不存在文件的相对链接（课件 PDF、作业解析 .md）：降级成纯文本。

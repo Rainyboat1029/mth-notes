@@ -77,6 +77,12 @@
     <p>Lectures 1–8 的知识框架与常见题型。</p>
     <span class="ncard-cta">打开 →</span>
   </a>
+  <a class="ncard" href="final-review/">
+    <span class="ncard-badge">FINAL</span>
+    <h3>期末复习笔记</h3>
+    <p>Lectures 1–13 的知识框架、题型与易错点。</p>
+    <span class="ncard-cta">打开 →</span>
+  </a>
 
 </div>
 

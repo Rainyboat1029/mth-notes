@@ -13,7 +13,7 @@
   <a class="ncard" href="mth028/">
     <span class="ncard-badge">MTH028</span>
     <h3>线性代数 Linear Algebra</h3>
-    <p>12 讲讲义（§1.1–§5.2）· 期中复习 L1–L8 · 两套练习卷与解析</p>
+    <p>12 讲讲义（§1.1–§5.2）· 期中复习 L1–L8 · 期末复习 L1–L13 · 两套练习卷与解析</p>
     <span class="ncard-cta">进入课程 →</span>
   </a>
 </div>
