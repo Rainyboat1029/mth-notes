@@ -1,0 +1,4552 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="MTH026 微积分与 MTH028 线性代数的讲义、期中复习、练习题与答题卡">
+      
+      
+      
+        <link rel="canonical" href="https://rainyboat1029.github.io/mth-notes/mth028/final-review/">
+      
+      
+        <link rel="prev" href="../midterm-review/">
+      
+      
+        <link rel="next" href="../practice-basic/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>期末复习（L1–L13） - 数学笔记 · MTH026 / MTH028</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../javascripts/katex/katex.min.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#mth028-i" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="数学笔记 · MTH026 / MTH028" class="md-header__button md-logo" aria-label="数学笔记 · MTH026 / MTH028" data-md-component="logo">
+      
+  <img src="../../assets/logo.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            数学笔记 · MTH026 / MTH028
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              期末复习（L1–L13）
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到深色模式"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="切换到深色模式" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="切换到浅色模式"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="切换到浅色模式" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../mth026/" class="md-tabs__link">
+          
+  
+  
+  微积分 MTH026
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  线性代数 MTH028
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="数学笔记 · MTH026 / MTH028" class="md-nav__button md-logo" aria-label="数学笔记 · MTH026 / MTH028" data-md-component="logo">
+      
+  <img src="../../assets/logo.svg" alt="logo">
+
+    </a>
+    数学笔记 · MTH026 / MTH028
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    微积分 MTH026
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    微积分 MTH026
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 1 · 函数与预备知识
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 2 · 极限概念与运算法则
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 3 · 无穷极限与三角极限
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 4 · 指数对数极限与连续性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 5 · 导数与求导法则
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 6 · 隐微分与相关变化率
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 7 · 最值与凹凸性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 8 · 优化与函数作图
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 9 · 中值定理与洛必达
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 10 · 反导数与定积分
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 11 · 微积分基本定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/lecture12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 12 · 积分中值定理与积分技巧
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/midterm-review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期中复习（L1–L6）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/final-review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末复习（L1–L12）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/concept-limits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    极限的严谨定义
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_17" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_17" id="__nav_2_17_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    练习
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_17_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_17">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    练习
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/practice-basic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基础卷 · Week 1–6
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../mth026/practice-advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    进阶卷 · 综合提高
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    线性代数 MTH028
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    线性代数 MTH028
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    课程概览
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture01/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 1 · §1.1 线性方程组
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture02/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 2 · §1.2 行化简
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture03/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 3 · §1.3–1.4 向量与矩阵方程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture04/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 4 · §1.5 解集
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture05/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 5 · §1.8 线性变换
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture06/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 6 · §2.1 矩阵运算
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture07/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 7 · §2.2 矩阵的逆
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture08/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 8 · §2.8 子空间
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture09/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 9 · §2.9 维数与秩
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture10/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 10 · §3.1 行列式入门
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture11/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 11 · §3.2 行列式的性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lecture12/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lecture 12 · §5.1–5.2 特征值与相似
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../midterm-review/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期中复习（L1–L8）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末复习（L1–L13）
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期末复习（L1–L13）
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0. 考前记背与动手清单
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="0. 考前记背与动手清单">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#01" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.1 方程组、矩阵与线性变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#02" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.2 相容、张满与唯一性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#03" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.3 零空间、基与秩
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#04" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.4 方阵、行列式、特征值与换基
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        定义、条件与写法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        做过的题怎么复盘
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        对照课程资料
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        按题目找方法
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 线性方程组、消元与解集
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 线性方程组、消元与解集">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 方程、矩阵与等价变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-refrref" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 REF、RREF 与主元
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 齐次解、特解与参数向量式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1assignment-415-q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 1｜判断哪些右端有解，再写出全部解（Assignment 4，§1.5 Q2）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 向量方程、张成与线性无关
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. 向量方程、张成与线性无关">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 同一道题的四种写法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 线性组合、成员判定与张满
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 线性无关与线性相关
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2quiz-1-q13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 2｜用矩阵乘法读出线性组合（Quiz 1 Q13）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 线性变换、标准矩阵与几何操作
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. 线性变换、标准矩阵与几何操作">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 线性、像、原像与标准矩阵
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 单射、满射与复合
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 常用几何变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3assignment-519-q3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 3｜逐列追踪两次反射（Assignment 5，§1.9 Q3）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 矩阵运算、逆矩阵与可逆矩阵定理
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 矩阵运算、逆矩阵与可逆矩阵定理">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 矩阵大小、乘法、转置与幂
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 逆矩阵的定义、公式与方程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 初等矩阵与增广求逆
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-invertible-matrix-theorem-imt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 可逆矩阵定理（Invertible Matrix Theorem, IMT）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4assignment-722-q3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 4｜用一次增广消元同时解出三列逆矩阵（Assignment 7，§2.2 Q3）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 子空间、基、坐标、维数与秩
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. 子空间、基、坐标、维数与秩">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 判子空间的三条与两种表示
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 零空间、列空间与求基通式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 唯一表示与坐标向量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 维数、基定理与秩–零化度
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5assignment-828-q4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 5｜同一矩阵的两组基（Assignment 8，§2.8 Q4）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-29" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 6｜从向量求坐标，再还原（课堂 §2.9 练习）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. 行列式、行变换与面积
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. 行列式、行变换与面积">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 余子式、代数余子式与展开
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 从消元跟踪行列式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 乘积、逆、数乘与几何意义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7assignment-10-q1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 7｜换一次行，造出零，再展开（Assignment 10 Q1）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8assignment-10-q3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 8｜已知原行列式，计算重排与混合行（Assignment 10 Q3）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 特征值、特征空间、重数与相似
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. 特征值、特征空间、重数与相似">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 从方向不变到齐次方程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 特征多项式与两种重数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 互异特征值与求解模板
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9assignment-1152-q1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 9｜特征方程有三个因子，逐个解回向量（Assignment 11，§5.2 Q1）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74-similar-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4 相似矩阵（similar matrices）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. 对角化、构造特征向量基与矩阵幂
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. 对角化、构造特征向量基与矩阵幂">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 对角化的三个等价视角
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-gm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 何时可对角化？什么时候必须算 GM？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10assignment-1152-q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 10｜先用秩解参数，再构造完整对角化（Assignment 11，§5.2 Q2 延伸）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3 高次幂与相似变换中的乘法顺序
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 11｜把幂运算留在对角矩阵上（课堂 §5.3 练习）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_16" id="__nav_3_16_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    练习
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_16">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    练习
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice-basic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    基础卷 · Week 1–8
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../practice-advanced/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    进阶卷 · 综合提高
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#0" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0. 考前记背与动手清单
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="0. 考前记背与动手清单">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#01" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.1 方程组、矩阵与线性变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#02" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.2 相容、张满与唯一性
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#03" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.3 零空间、基与秩
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#04" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        0.4 方阵、行列式、特征值与换基
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        定义、条件与写法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        做过的题怎么复盘
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        对照课程资料
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        按题目找方法
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. 线性方程组、消元与解集
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. 线性方程组、消元与解集">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 方程、矩阵与等价变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-refrref" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 REF、RREF 与主元
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 齐次解、特解与参数向量式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#1assignment-415-q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 1｜判断哪些右端有解，再写出全部解（Assignment 4，§1.5 Q2）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. 向量方程、张成与线性无关
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. 向量方程、张成与线性无关">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 同一道题的四种写法
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 线性组合、成员判定与张满
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 线性无关与线性相关
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2quiz-1-q13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 2｜用矩阵乘法读出线性组合（Quiz 1 Q13）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. 线性变换、标准矩阵与几何操作
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. 线性变换、标准矩阵与几何操作">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 线性、像、原像与标准矩阵
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 单射、满射与复合
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 常用几何变换
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3assignment-519-q3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 3｜逐列追踪两次反射（Assignment 5，§1.9 Q3）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. 矩阵运算、逆矩阵与可逆矩阵定理
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. 矩阵运算、逆矩阵与可逆矩阵定理">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 矩阵大小、乘法、转置与幂
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#42" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.2 逆矩阵的定义、公式与方程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#43" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.3 初等矩阵与增广求逆
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#44-invertible-matrix-theorem-imt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.4 可逆矩阵定理（Invertible Matrix Theorem, IMT）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4assignment-722-q3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 4｜用一次增广消元同时解出三列逆矩阵（Assignment 7，§2.2 Q3）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. 子空间、基、坐标、维数与秩
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. 子空间、基、坐标、维数与秩">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 判子空间的三条与两种表示
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 零空间、列空间与求基通式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 唯一表示与坐标向量
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#54" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.4 维数、基定理与秩–零化度
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5assignment-828-q4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 5｜同一矩阵的两组基（Assignment 8，§2.8 Q4）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-29" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 6｜从向量求坐标，再还原（课堂 §2.9 练习）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. 行列式、行变换与面积
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. 行列式、行变换与面积">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 余子式、代数余子式与展开
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 从消元跟踪行列式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 乘积、逆、数乘与几何意义
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7assignment-10-q1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 7｜换一次行，造出零，再展开（Assignment 10 Q1）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8assignment-10-q3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 8｜已知原行列式，计算重排与混合行（Assignment 10 Q3）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. 特征值、特征空间、重数与相似
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. 特征值、特征空间、重数与相似">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 从方向不变到齐次方程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#72" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 特征多项式与两种重数
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#73" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 互异特征值与求解模板
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9assignment-1152-q1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 9｜特征方程有三个因子，逐个解回向量（Assignment 11，§5.2 Q1）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#74-similar-matrices" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4 相似矩阵（similar matrices）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. 对角化、构造特征向量基与矩阵幂
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. 对角化、构造特征向量基与矩阵幂">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#81" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.1 对角化的三个等价视角
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#82-gm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.2 何时可对角化？什么时候必须算 GM？
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10assignment-1152-q2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 10｜先用秩解参数，再构造完整对角化（Assignment 11，§5.2 Q2 延伸）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#83" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8.3 高次幂与相似变换中的乘法顺序
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-53" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        例 11｜把幂运算留在对角矩阵上（课堂 §5.3 练习）
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="mth028-i">MTH028 线性代数 I｜期末复习笔记<a class="headerlink" href="#mth028-i" title="Permanent link">¶</a></h1>
+<p>覆盖现有 Lecture 1–13（§1.1–1.5、§1.7–1.9、§2.1–2.3、§2.8–2.9、§3.1–3.2、§5.1–5.3）。例题取自已做过的作业、Quiz 和课堂练习，部分题目延伸到后续知识点。约定向量写成列向量，默认在实数域上讨论。<span class="arithmatex">\(A\)</span> 为 <span class="arithmatex">\(m\times n\)</span> 时，<span class="arithmatex">\(m\)</span> 是方程数或输出分量数，<span class="arithmatex">\(n\)</span> 是未知数或输入分量数。</p>
+<p><a id="checklist"></a></p>
+<h2 id="0">0. 考前记背与动手清单<a class="headerlink" href="#0" title="Permanent link">¶</a></h2>
+<p>每项都可以用一小题验证。正式解答先写判断条件或方程，再展示产生结论的关键行变换、等式或反例。</p>
+<h3 id="01">0.1 方程组、矩阵与线性变换<a class="headerlink" href="#01" title="Permanent link">¶</a></h3>
+<h4 id="1">1. 同一个方程组的四种写法<a class="headerlink" href="#1" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(A=[\mathbf a_1\ \cdots\ \mathbf a_n]\in\mathbb R^{m\times n}\)</span>，<span class="arithmatex">\(\mathbf x\in\mathbb R^n\)</span>，<span class="arithmatex">\(\mathbf b\in\mathbb R^m\)</span>。</p>
+<div class="arithmatex">\[
+\underbrace{\left\{\sum_{j=1}^n a_{ij}x_j=b_i\right\}_{i=1}^m}_{\text{方程组}}
+\ \longleftrightarrow\
+\underbrace{[A\mid\mathbf b]}_{\text{增广矩阵}}
+\ \longleftrightarrow\
+\underbrace{\sum_{j=1}^n x_j\mathbf a_j=\mathbf b}_{\text{向量方程}}
+\ \longleftrightarrow\
+\underbrace{A\mathbf x=\mathbf b}_{\text{矩阵方程}}.
+\]</div>
+<p>取向量方程的第 <span class="arithmatex">\(i\)</span> 个分量即得第 <span class="arithmatex">\(i\)</span> 条方程。<strong>做题</strong>　消元用增广矩阵（augmented matrix），写列之间的组合用向量方程（vector equation）。</p>
+<h4 id="2">2. 同一次矩阵乘法的两种读法<a class="headerlink" href="#2" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(A\in\mathbb R^{m\times n},\ B\in\mathbb R^{n\times p}\)</span>，则 <span class="arithmatex">\(AB\in\mathbb R^{m\times p}\)</span>。</p>
+<div class="arithmatex">\[
+\underbrace{(AB)_{ij}=\sum_{k=1}^n a_{ik}b_{kj}}_{\text{行列配对（row-column rule）}},
+\qquad
+\underbrace{(AB)_{:j}=A\mathbf b_j=\sum_{k=1}^n b_{kj}\mathbf a_k}_{\text{列组合法（column combination rule）}}.
+\]</div>
+<p>右式取第 <span class="arithmatex">\(i\)</span> 个分量即得左式。<strong>做题</strong>　求 <span class="arithmatex">\((AB)_{21}\)</span> 就用 <span class="arithmatex">\(A\)</span> 第 2 行配 <span class="arithmatex">\(B\)</span> 第 1 列。反求 <span class="arithmatex">\(\mathbf b_1\)</span> 就解 <span class="arithmatex">\(A\mathbf b_1=(AB)_{:1}\)</span>。</p>
+<h4 id="3">3. 行等价、消元与解集<a class="headerlink" href="#3" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(E\)</span> 是若干初等行变换（elementary row operations）对应的可逆矩阵之积。</p>
+<div class="arithmatex">\[
+[A\mid\mathbf b]\longmapsto[EA\mid E\mathbf b],
+\qquad
+A\mathbf x=\mathbf b
+\ \overset{\times E}{\underset{\times E^{-1}}{\rightleftarrows}}\
+EA\mathbf x=E\mathbf b.
+\]</div>
+<p><strong>做题</strong>　右端同步更新。行阶梯形（REF）可找主元、判相容并回代；行最简形（RREF）可直接读基本变量。<span class="arithmatex">\([0\ 0\mid0]\Rightarrow 0=0\)</span>；<span class="arithmatex">\([0\ 0\mid1]\Rightarrow 0=1\Rightarrow\)</span> 无解。</p>
+<h4 id="4">4. 线性变换、标准矩阵与复合<a class="headerlink" href="#4" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(T:\mathbb R^n\to\mathbb R^m\)</span>、<span class="arithmatex">\(S:\mathbb R^m\to\mathbb R^p\)</span> 都是线性变换（linear transformations）。</p>
+<div class="arithmatex">\[
+\mathbf x=\sum_jx_j\mathbf e_j
+\Longrightarrow
+T(\mathbf x)=\sum_jx_jT(\mathbf e_j)=A\mathbf x,
+\qquad A=[T(\mathbf e_1)\ \cdots\ T(\mathbf e_n)].
+\]</div>
+<p>若 <span class="arithmatex">\(S\)</span> 的标准矩阵（standard matrix）为 <span class="arithmatex">\(B\)</span>，则 <span class="arithmatex">\((S\circ T)(\mathbf x)=B(A\mathbf x)=(BA)\mathbf x\)</span>。<strong>做题</strong>　求标准矩阵时把 <span class="arithmatex">\(T(\mathbf e_j)\)</span> 放第 <span class="arithmatex">\(j\)</span> 列。求复合（composition）时最先做的变换写在最右。例：先横向拉伸两倍再逆时针转 <span class="arithmatex">\(90^\circ\)</span>，<span class="arithmatex">\(\mathbf e_1\mapsto (2,0)^T\mapsto(0,2)^T\)</span>；交换顺序，<span class="arithmatex">\(\mathbf e_1\mapsto(0,1)^T\mapsto(0,1)^T\)</span>。</p>
+<h3 id="02">0.2 相容、张满与唯一性<a class="headerlink" href="#02" title="Permanent link">¶</a></h3>
+<p>第 5–7 条用同一张较小的数字板：</p>
+<div class="arithmatex">\[
+A=\begin{bmatrix}1&amp;2&amp;1\\2&amp;4&amp;2\end{bmatrix},
+\qquad
+\left[\begin{array}{ccc|c}1&amp;2&amp;1&amp;b_1\\2&amp;4&amp;2&amp;b_2\end{array}\right]
+\xrightarrow{R_2\gets R_2-2R_1}
+\left[\begin{array}{ccc|c}1&amp;2&amp;1&amp;b_1\\0&amp;0&amp;0&amp;b_2-2b_1\end{array}\right].
+\]</div>
+<h4 id="5">5. 指定的目标能不能拼出<a class="headerlink" href="#5" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　固定 <span class="arithmatex">\(\mathbf b\in\mathbb R^m\)</span>，取 <span class="arithmatex">\(T(\mathbf x)=A\mathbf x\)</span>。</p>
+<div class="arithmatex">\[
+\exists\,\mathbf x:\ A\mathbf x=\mathbf b
+\iff \mathbf b\text{ 是各列的线性组合}
+\iff \mathbf b\in\operatorname{Col}A
+\iff \mathbf b\in\operatorname{range}T.
+\]</div>
+<p>第一个等价来自 <span class="arithmatex">\(A\mathbf x=\sum_j x_j\mathbf a_j\)</span>，后两步分别用列空间（column space）和值域（range）的定义。<strong>做题</strong>　化简 <span class="arithmatex">\([A\mid\mathbf b]\)</span>。本例相容条件是 <span class="arithmatex">\(b_2=2b_1\)</span>，所以 <span class="arithmatex">\((1,2)^T\)</span> 可达，<span class="arithmatex">\((0,1)^T\)</span> 无原像。</p>
+<h4 id="6">6. 能不能拼出每个目标<a class="headerlink" href="#6" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　现在要求对 <span class="arithmatex">\(\mathbb R^m\)</span> 的<strong>每个</strong>右端都成立。</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\forall\,\mathbf b\in\mathbb R^m,\ \exists\,\mathbf x:\ A\mathbf x=\mathbf b
+&amp;\iff \operatorname{Col}A=\mathbb R^m
+\iff T:\mathbb R^n\to\mathbb R^m\text{ 满射（surjective）}\\
+&amp;\iff \text{每行有主元}
+\iff \operatorname{rank}A=m .
+\end{aligned}
+\]</div>
+<p>每行有主元时可对任意右端回代。若阶梯形 <span class="arithmatex">\(EA\)</span> 的第 <span class="arithmatex">\(i\)</span> 行全零，取 <span class="arithmatex">\(\mathbf b=E^{-1}\mathbf e_i\)</span>，化简后该行就是 <span class="arithmatex">\(0=1\)</span>。<strong>做题</strong>　只化简系数板并数主元行。本例秩为 <span class="arithmatex">\(1&lt;2\)</span>，所以张不满 <span class="arithmatex">\(\mathbb R^2\)</span>。</p>
+<h4 id="7">7. 拼得出来时，配法是否唯一<a class="headerlink" href="#7" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　要用「唯一解」描述一个固定右端，先确认它相容。</p>
+<div class="arithmatex">\[
+\begin{aligned}
+A\mathbf x=A\mathbf y&amp;\iff A(\mathbf x-\mathbf y)=\mathbf0,\\
+\operatorname{Nul}A=\{\mathbf0\}
+&amp;\iff \text{各列线性无关（linearly independent）}\\
+&amp;\iff \text{每列有主元}
+\iff \text{无自由变量}
+\iff \operatorname{rank}A=n
+\iff T\text{ 单射（injective）}.
+\end{aligned}
+\]</div>
+<p><strong>做题</strong>　解 <span class="arithmatex">\(A\mathbf x=0\)</span>，找自由列。本例 <span class="arithmatex">\(x_1=-2x_2-x_3\)</span>，所以 <span class="arithmatex">\(\mathbf h=(-2,1,0)^T\)</span> 是非零齐次解。对可达的 <span class="arithmatex">\(\mathbf b=(1,2)^T\)</span>，<span class="arithmatex">\((1,0,0)^T\)</span> 与 <span class="arithmatex">\((1,0,0)^T+\mathbf h=(-1,1,0)^T\)</span> 都是解。</p>
+<table>
+<thead>
+<tr>
+<th>矩阵</th>
+<th>主元条件</th>
+<th>结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\([1\ 1]\)</span></td>
+<td>每行有主元，第 2 列无主元</td>
+<td>满射，各列相关</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\begin{bmatrix}1\\0\end{bmatrix}\)</span></td>
+<td>每列有主元，第 2 行无主元</td>
+<td>各列无关，张不满 <span class="arithmatex">\(\mathbb R^2\)</span></td>
+</tr>
+</tbody>
+</table>
+<h5 id="amathbf-xmathbf0">专项判据：如何判断 <span class="arithmatex">\(A\mathbf x=\mathbf0\)</span> 有非平凡解？<a class="headerlink" href="#amathbf-xmathbf0" title="Permanent link">¶</a></h5>
+<p><strong>前提</strong>　<span class="arithmatex">\(A\in\mathbb R^{m\times n}\)</span>，平凡解（trivial solution）<span class="arithmatex">\(\mathbf x=\mathbf0\)</span> 永远存在。记 <span class="arithmatex">\(r=\operatorname{rank}A\)</span>。</p>
+<div class="arithmatex">\[
+\boxed{\exists\,\mathbf x\ne\mathbf0:\ A\mathbf x=\mathbf0
+\iff r&lt;n
+\iff n-r&gt;0
+\iff \text{至少一列无主元}.}
+\]</div>
+<p><strong>计算算法（非平凡解判定）。</strong></p>
+<ol>
+<li>数原矩阵的列数 <span class="arithmatex">\(n\)</span>。若 <span class="arithmatex">\(n&gt;m\)</span>，则 <span class="arithmatex">\(r\le m&lt;n\)</span>，直接判定有非平凡解。</li>
+<li>其余情况把系数矩阵 <span class="arithmatex">\(A\)</span> 化到 <strong>REF（row echelon form）</strong>，数每个非零行的首个非零格，共 <span class="arithmatex">\(r\)</span> 个主元。</li>
+<li>比较 <span class="arithmatex">\(r\)</span> 与 <span class="arithmatex">\(n\)</span>：<span class="arithmatex">\(r&lt;n\)</span> 则有非平凡解及无穷多解（有自由变量）；<span class="arithmatex">\(r=n\)</span> 则只有平凡解。只判断时 REF 已足够，主元的值可以不是 <span class="arithmatex">\(1\)</span>。</li>
+<li>若还要求一个非平凡解，令某个自由变量为 <span class="arithmatex">\(1\)</span>、其余自由变量为 <span class="arithmatex">\(0\)</span>，从 REF 最后一条非零行往上回代。若要求全部解或零空间的基，可继续化到 RREF，再按自由变量拆成参数向量。</li>
+</ol>
+<p>例如</p>
+<div class="arithmatex">\[
+A=\begin{bmatrix}1&amp;2&amp;3\\2&amp;4&amp;7\\3&amp;6&amp;10\end{bmatrix}
+\xrightarrow{\substack{R_2\leftarrow R_2-2R_1\\R_3\leftarrow R_3-3R_1}}
+\begin{bmatrix}1&amp;2&amp;3\\0&amp;0&amp;1\\0&amp;0&amp;1\end{bmatrix}
+\xrightarrow{R_3\leftarrow R_3-R_2}
+\begin{bmatrix}\boxed{1}&amp;2&amp;3\\0&amp;0&amp;\boxed{1}\\0&amp;0&amp;0\end{bmatrix}.
+\]</div>
+<p><span class="arithmatex">\(r=2&lt;3=n\)</span>，故有非平凡解。第 <span class="arithmatex">\(2\)</span> 列自由，取 <span class="arithmatex">\(x_2=1\)</span>，第二行给 <span class="arithmatex">\(x_3=0\)</span>，第一行给 <span class="arithmatex">\(x_1=-2\)</span>，得到 <span class="arithmatex">\(\mathbf x=(-2,1,0)^T\)</span>。直接乘回 <span class="arithmatex">\(A\mathbf x=\mathbf0\)</span>。</p>
+<p><strong>哪些判断共用 <span class="arithmatex">\(A\mathbf x=\mathbf0\)</span>？</strong></p>
+<p>对任意 <span class="arithmatex">\(m\times n\)</span> 矩阵 <span class="arithmatex">\(A\)</span>，设 <span class="arithmatex">\(T:\mathbb R^n\to\mathbb R^m,\ T(\mathbf x)=A\mathbf x\)</span>。</p>
+<table>
+<thead>
+<tr>
+<th>题目问法</th>
+<th>只有平凡解</th>
+<th>有非平凡解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>线性无关（Linear Independence）</td>
+<td>各列线性无关</td>
+<td>各列线性相关</td>
+</tr>
+<tr>
+<td>单射（One-to-One）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td>零空间（Null Space）</td>
+<td><span class="arithmatex">\(\operatorname{Nul}A=\{\mathbf0\}\)</span></td>
+<td>包含非零向量</td>
+</tr>
+<tr>
+<td>零空间维数（Nullity）</td>
+<td><span class="arithmatex">\(0\)</span></td>
+<td><span class="arithmatex">\(&gt;0\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 的解是否唯一（已知有解）</td>
+<td>唯一解</td>
+<td>无穷多解</td>
+</tr>
+</tbody>
+</table>
+<p><strong>对于 <span class="arithmatex">\(n\times n\)</span> 方阵 <span class="arithmatex">\(A\)</span>，还可以用同一个计算判断以下事项。</strong></p>
+<table>
+<thead>
+<tr>
+<th>题目问法</th>
+<th>只有平凡解</th>
+<th>有非平凡解</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>是否可逆（Invertible）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td>是否满射（Onto）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td>各列是否构成 <span class="arithmatex">\(\mathbb R^n\)</span> 的基（Basis）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td>行列式（Determinant）</td>
+<td><span class="arithmatex">\(\det A\ne0\)</span></td>
+<td><span class="arithmatex">\(\det A=0\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(0\)</span> 是否为特征值（Eigenvalue）</td>
+<td>否</td>
+<td>是</td>
+</tr>
+</tbody>
+</table>
+<p>对于一般矩形矩阵，满射要检查每行有无主元。判断一组向量是否为目标子空间的基，还需确认向量属于该空间且张成目标空间；若向量个数恰好等于目标空间的维数，线性无关即可推出它们构成基。</p>
+<p>判断其他数 <span class="arithmatex">\(\lambda\)</span> 是否为方阵 <span class="arithmatex">\(A\)</span> 的特征值时，将系数矩阵换成 <span class="arithmatex">\(A-\lambda I\)</span>，使用同样的齐次方程判定：</p>
+<div class="arithmatex">\[
+\boxed{\lambda\text{ 是特征值}\iff (A-\lambda I)\mathbf x=\mathbf0\text{ 有非平凡解}}.
+\]</div>
+<p>对角化也利用最后一条对应的齐次计算：对已求出的每个 <span class="arithmatex">\(\lambda\)</span>，数 <span class="arithmatex">\(A-\lambda I\)</span> 的自由变量，即 <span class="arithmatex">\(\dim E_\lambda\)</span>，再检查能否凑齐 <span class="arithmatex">\(n\)</span> 个线性无关的特征向量。</p>
+<h5 id="amathbf-xmathbf-b">专项判据：哪些知识点共用 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 的有解判断？<a class="headerlink" href="#amathbf-xmathbf-b" title="Permanent link">¶</a></h5>
+<p><strong>固定一个右端</strong> <span class="arithmatex">\(\mathbf b\in\mathbb R^m\)</span>，设 <span class="arithmatex">\(T(\mathbf x)=A\mathbf x\)</span>。</p>
+<table>
+<thead>
+<tr>
+<th>题目问法</th>
+<th>有解（Consistent）</th>
+<th>无解（Inconsistent）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(\mathbf b\)</span> 是否为各列的线性组合（Linear Combination）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\mathbf b\)</span> 是否属于各列的张成空间（Span）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\mathbf b\)</span> 是否属于 <span class="arithmatex">\(\operatorname{Col}A\)</span>（Column Space）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\mathbf b\)</span> 是否属于变换 <span class="arithmatex">\(T\)</span> 的值域（Range）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\mathbf b\)</span> 是否存在原像（Preimage）</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\mathbf b\)</span> 能否用给定向量组表示</td>
+<td>可以</td>
+<td>不可以</td>
+</tr>
+<tr>
+<td>给定向量组是否存在拼出 <span class="arithmatex">\(\mathbf b\)</span> 的表示系数</td>
+<td>存在</td>
+<td>不存在</td>
+</tr>
+</tbody>
+</table>
+<div class="arithmatex">\[
+\boxed{
+\begin{aligned}
+A\mathbf x=\mathbf b\text{ 有解}
+&amp;\iff\mathbf b\in\operatorname{Col}A\\
+&amp;\iff\mathbf b\in\operatorname{Span}\{\mathbf a_1,\ldots,\mathbf a_n\}\\
+&amp;\iff\mathbf b\in\operatorname{Range}T
+\end{aligned}}
+\]</div>
+<p><strong>对所有右端的存在性</strong>　以下四项互相等价。</p>
+<table>
+<thead>
+<tr>
+<th>题目问法</th>
+<th>等价条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>各列是否张成 <span class="arithmatex">\(\mathbb R^m\)</span>（Span）</td>
+<td>对任意 <span class="arithmatex">\(\mathbf b\in\mathbb R^m\)</span>，方程都有解</td>
+</tr>
+<tr>
+<td>是否满射（Onto）</td>
+<td>每个输出都至少存在一个原像</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\operatorname{Col}A\)</span> 是否等于 <span class="arithmatex">\(\mathbb R^m\)</span></td>
+<td>列空间覆盖整个输出空间</td>
+</tr>
+<tr>
+<td>是否满行秩（Full Row Rank）</td>
+<td><span class="arithmatex">\(\operatorname{rank}A=m\)</span></td>
+</tr>
+</tbody>
+</table>
+<div class="arithmatex">\[
+\boxed{\forall\mathbf b\in\mathbb R^m,\ \exists\mathbf x:\ A\mathbf x=\mathbf b
+\iff A\text{ 每行有主元}}
+\]</div>
+<p><strong>计算算法（相容性判定）</strong>　给定一个右端时，将增广矩阵（Augmented Matrix）<span class="arithmatex">\([A\mid\mathbf b]\)</span> 化到 REF，检查有没有 <span class="arithmatex">\([0\ \cdots\ 0\mid c]\)</span>（<span class="arithmatex">\(c\ne0\)</span>）。</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\text{有矛盾行}&amp;\iff\operatorname{rank}[A\mid\mathbf b]&gt;\operatorname{rank}A\iff\text{无解},\\
+\text{无矛盾行}&amp;\iff\operatorname{rank}[A\mid\mathbf b]=\operatorname{rank}A\iff\text{有解}.
+\end{aligned}
+\]</div>
+<p>例如</p>
+<div class="arithmatex">\[
+\left[\begin{array}{ccc|c}1&amp;2&amp;1&amp;b_1\\2&amp;4&amp;2&amp;b_2\end{array}\right]
+\xrightarrow{R_2\leftarrow R_2-2R_1}
+\left[\begin{array}{ccc|c}1&amp;2&amp;1&amp;b_1\\0&amp;0&amp;0&amp;b_2-2b_1\end{array}\right].
+\]</div>
+<div class="arithmatex">\[
+\boxed{A\mathbf x=\mathbf b\text{ 有解}\iff b_2=2b_1}.
+\]</div>
+<p>故 <span class="arithmatex">\((1,2)^T\in\operatorname{Col}A\)</span>，而 <span class="arithmatex">\((1,3)^T\notin\operatorname{Col}A\)</span>。</p>
+<h5 id="amathbf-xmathbf-b-amathbf-xmathbf0"><span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 与 <span class="arithmatex">\(A\mathbf x=\mathbf0\)</span> 总对照<a class="headerlink" href="#amathbf-xmathbf-b-amathbf-xmathbf0" title="Permanent link">¶</a></h5>
+<table>
+<thead>
+<tr>
+<th>比较项</th>
+<th><span class="arithmatex">\(A\mathbf x=\mathbf b\)</span></th>
+<th><span class="arithmatex">\(A\mathbf x=\mathbf0\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>核心问题</td>
+<td>能否拼出目标（存在性，Existence）</td>
+<td>已有解时，配法是否唯一（Uniqueness）</td>
+</tr>
+<tr>
+<td>对应空间</td>
+<td><span class="arithmatex">\(\operatorname{Col}A\)</span></td>
+<td><span class="arithmatex">\(\operatorname{Nul}A\)</span></td>
+</tr>
+<tr>
+<td>核心判据</td>
+<td>增广矩阵有无矛盾行</td>
+<td>系数矩阵有无自由变量</td>
+</tr>
+<tr>
+<td>对应线性变换</td>
+<td>满射（Onto）：对所有 <span class="arithmatex">\(\mathbf b\)</span> 有解</td>
+<td>单射（One-to-One）：齐次方程只有零解</td>
+</tr>
+<tr>
+<td>主元口诀</td>
+<td>每 <strong>行</strong>有主元 <span class="arithmatex">\(\iff\)</span> 每个右端都能拼出</td>
+<td>每 <strong>列</strong>有主元 <span class="arithmatex">\(\iff\)</span> 每个可达右端的配法唯一</td>
+</tr>
+</tbody>
+</table>
+<p>基（Basis）的两个条件由此对应：张成保证存在性，线性无关保证唯一性。</p>
+<h3 id="03">0.3 零空间、基与秩<a class="headerlink" href="#03" title="Permanent link">¶</a></h3>
+<h4 id="8">8. 齐次解、零空间与非齐次通解<a class="headerlink" href="#8" title="Permanent link">¶</a></h4>
+<div class="arithmatex">\[
+\operatorname{Nul}A=\ker T=\{\mathbf h:A\mathbf h=\mathbf0\},
+\qquad
+A\mathbf h_1=A\mathbf h_2=0\ \Longrightarrow\ A(s\mathbf h_1+t\mathbf h_2)=0.
+\]</div>
+<p>第一式定义零空间／核（null space / kernel），第二式说明它对线性组合封闭，且 <span class="arithmatex">\(\mathbf0\in\operatorname{Nul}A\)</span>。<strong>前提与用法</strong>　先找到相容方程的特解（particular solution）<span class="arithmatex">\(\mathbf x_p\)</span>，再求齐次方向：</p>
+<div class="arithmatex">\[
+A\mathbf x=A\mathbf x_p=\mathbf b
+\iff A(\mathbf x-\mathbf x_p)=\mathbf0
+\iff \mathbf x\in\mathbf x_p+\operatorname{Nul}A.
+\]</div>
+<h4 id="9">9. 基与坐标是唯一表示的两面<a class="headerlink" href="#9" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(\mathcal B=(\mathbf v_1,\ldots,\mathbf v_d)\)</span> 是 <span class="arithmatex">\(H\)</span> 中有固定顺序的向量组，记 <span class="arithmatex">\(P_{\mathcal B}=[\mathbf v_1\ \cdots\ \mathbf v_d]\)</span>。</p>
+<div class="arithmatex">\[
+\mathcal B\text{ 是 }H\text{ 的基（basis）}
+\iff
+\underbrace{\operatorname{Col}P_{\mathcal B}=H}_{\text{存在}}
+\quad\text{且}\quad
+\underbrace{\operatorname{Nul}P_{\mathcal B}=\{\mathbf0\}}_{\text{唯一}}
+\iff
+\forall\,\mathbf x\in H,\ \exists!\,\mathbf c:\ P_{\mathcal B}\mathbf c=\mathbf x .
+\]</div>
+<p><strong>做题</strong>　解 <span class="arithmatex">\(P_{\mathcal B}\mathbf c=\mathbf x\)</span> 得坐标向量（coordinate vector）<span class="arithmatex">\([\mathbf x]_{\mathcal B}=\mathbf c\)</span>。对 <span class="arithmatex">\(H\)</span> 中恰好 <span class="arithmatex">\(\dim H\)</span> 个向量，基定理（basis theorem）允许只证张成或无关。例：<span class="arithmatex">\(\mathbf x=2\mathbf v_1-\mathbf v_2\)</span> 时，换基顺序 <span class="arithmatex">\((\mathbf v_1,\mathbf v_2)\to(\mathbf v_2,\mathbf v_1)\)</span>，坐标从 <span class="arithmatex">\((2,-1)^T\)</span> 换成 <span class="arithmatex">\((-1,2)^T\)</span>。</p>
+<h4 id="10">10. 同一次消元怎样读出两组基<a class="headerlink" href="#10" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(U=EA\)</span> 是阶梯形，<span class="arithmatex">\(E\)</span> 可逆。<span class="arithmatex">\(U\mathbf c=0\iff A\mathbf c=0\)</span>，所以同一组列权重在两张板上具有相同的依赖关系。</p>
+<table>
+<thead>
+<tr>
+<th>对象</th>
+<th>操作</th>
+<th>得到的数量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(\operatorname{Col}A\)</span> 的基</td>
+<td>在 <span class="arithmatex">\(U\)</span> 圈主元列号，回 <strong><span class="arithmatex">\(A\)</span></strong> 取对应原列</td>
+<td>主元数 <span class="arithmatex">\(r=\operatorname{rank}A\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\operatorname{Nul}A\)</span> 的基</td>
+<td>解 <span class="arithmatex">\(U\mathbf x=0\)</span>，每次将一个自由变量设为 <span class="arithmatex">\(1\)</span>、其余设为 <span class="arithmatex">\(0\)</span></td>
+<td>自由变量数 <span class="arithmatex">\(n-r=\operatorname{nullity}A\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>主元列在阶梯形中无关且张成列空间。齐次方向在自由变量分量上组成单位阵，故无关且能生成全部解。<strong>核对</strong>　秩–零化度定理（rank–nullity theorem）给出 <span class="arithmatex">\(r+(n-r)=n\)</span>。本例 <span class="arithmatex">\(\operatorname{Col}A=\operatorname{Span}\{(1,2)^T\}\)</span>，化简后的列空间是 <span class="arithmatex">\(\operatorname{Span}\{(1,0)^T\}\)</span>；两个空间用的是同一个主元<strong>列号</strong>。</p>
+<h3 id="04">0.4 方阵、行列式、特征值与换基<a class="headerlink" href="#04" title="Permanent link">¶</a></h3>
+<h4 id="11">11. 方阵可逆的等价判据<a class="headerlink" href="#11" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(A\in\mathbb R^{n\times n}\)</span>。可逆矩阵定理（Invertible Matrix Theorem）可沿两条链记：</p>
+<div class="arithmatex">\[
+\begin{aligned}
+A\text{ 可逆}
+&amp;\iff \operatorname{RREF}(A)=I_n
+\iff \operatorname{rank}A=n
+\iff \det A\ne0
+\iff 0\text{ 不是特征值},\\
+\operatorname{rank}A=n
+&amp;\iff \text{每列有主元／单射}
+\iff \text{每行有主元／满射}\\
+&amp;\iff \text{原列构成 }\mathbb R^n\text{ 的基}
+\iff \forall\,\mathbf b\in\mathbb R^n,\ \exists!\,\mathbf x:\ A\mathbf x=\mathbf b .
+\end{aligned}
+\]</div>
+<p>方阵行列数同为 <span class="arithmatex">\(n\)</span>，所以两个满主元条件等价。消元后对角积非零等价于满主元。<span class="arithmatex">\(\lambda=0\)</span> 是特征值当且仅当 <span class="arithmatex">\(A\mathbf v=0\)</span> 有非零解。<strong>做题</strong>　三角阵先看对角格。已知同阶 <span class="arithmatex">\(BA=I\)</span> 时，<span class="arithmatex">\(A\mathbf x=0\Rightarrow \mathbf x=BA\mathbf x=0\Rightarrow A\)</span> 可逆，故 <span class="arithmatex">\(B=A^{-1}\)</span>。</p>
+<h4 id="12">12. 求逆的三种看法<a class="headerlink" href="#12" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(A\)</span> 为可逆方阵。令 <span class="arithmatex">\(E=E_k\cdots E_1\)</span>，其中 <span class="arithmatex">\(E_i\)</span> 是按执行顺序编号的初等矩阵（elementary matrices）。</p>
+<div class="arithmatex">\[
+AX=I\iff A\mathbf x_j=\mathbf e_j\quad(\forall j),
+\qquad
+[A\mid I]\longmapsto[EA\mid E]=[I\mid A^{-1}].
+\]</div>
+<p><strong>做题</strong>　求整张逆矩阵用增广法，只求第 <span class="arithmatex">\(j\)</span> 列就解单位右端 <span class="arithmatex">\(\mathbf e_j\)</span>。先做的 <span class="arithmatex">\(E_1\)</span> 最靠近 <span class="arithmatex">\(A\)</span>。<span class="arithmatex">\(AX=B\Rightarrow X=A^{-1}B\)</span>，<span class="arithmatex">\(XA=B\Rightarrow X=BA^{-1}\)</span>。</p>
+<h4 id="13">13. 行列式的计算与几何含义<a class="headerlink" href="#13" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(A\)</span> 为方阵。若用消元求值，设换行 <span class="arithmatex">\(s\)</span> 次，非零行倍乘因子的积为 <span class="arithmatex">\(C\)</span>，最后得到三角阵 <span class="arithmatex">\(U\)</span>。</p>
+<div class="arithmatex">\[
+\det A=\sum_j a_{ij}(-1)^{i+j}\det A_{ij}
+=\frac{(-1)^s}{C}\prod_i u_{ii}.
+\]</div>
+<p>第一式是沿第 <span class="arithmatex">\(i\)</span> 行的代数余子式展开（cofactor expansion）。第二式来自 <span class="arithmatex">\(\det U=(-1)^sC\det A\)</span>；三角阵沿只有一个可能非零项的边逐阶展开，得到 <span class="arithmatex">\(\det U=\prod_i u_{ii}\)</span>。二维中，<span class="arithmatex">\(|\det A|\)</span> 是面积缩放倍率，符号记录取向（orientation）。</p>
+<p><strong>做题</strong>　零多就展开，三角阵就乘对角格，一般矩阵可造零再还原符号和倍数。例：<span class="arithmatex">\(\det\begin{bmatrix}0&amp;1\\1&amp;0\end{bmatrix}=-1\)</span>，面积倍率为 <span class="arithmatex">\(1\)</span>，取向翻转。</p>
+<h4 id="14">14. 特征向量、齐次方程与特征方程<a class="headerlink" href="#14" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(A\)</span> 为方阵，固定 <span class="arithmatex">\(\lambda\)</span>，候选特征向量（eigenvector）须非零。</p>
+<div class="arithmatex">\[
+\begin{aligned}
+\exists\,\mathbf v\ne0:\ A\mathbf v=\lambda\mathbf v
+&amp;\iff \exists\,\mathbf v\ne0:\ (A-\lambda I)\mathbf v=0
+\iff \det(A-\lambda I)=0,\\
+E_\lambda&amp;=\operatorname{Nul}(A-\lambda I),\qquad
+\operatorname{GM}(\lambda)=\dim E_\lambda=n-\operatorname{rank}(A-\lambda I).
+\end{aligned}
+\]</div>
+<p><strong>做题</strong>　先用特征方程（characteristic equation）求根及代数重数（algebraic multiplicity），再只从对角格减该根，解齐次方程求特征空间（eigenspace）及几何重数（geometric multiplicity）。例：<span class="arithmatex">\(\begin{bmatrix}2&amp;1\\0&amp;2\end{bmatrix}\)</span> 与 <span class="arithmatex">\(2I_2\)</span> 的根 <span class="arithmatex">\(2\)</span> 都有 AM <span class="arithmatex">\(2\)</span>，对应的 GM 分别是 <span class="arithmatex">\(1\)</span> 和 <span class="arithmatex">\(2\)</span>。</p>
+<h4 id="15">15. 相似、换基与对角化<a class="headerlink" href="#15" title="Permanent link">¶</a></h4>
+<p><strong>前提</strong>　<span class="arithmatex">\(P\)</span> 是由新基向量作列的可逆方阵。实对角化（diagonalization）要求能选出一组实特征向量基。</p>
+<div class="arithmatex">\[
+\underbrace{\mathbf c\xrightarrow{P}P\mathbf c\xrightarrow{A}AP\mathbf c\xrightarrow{P^{-1}}P^{-1}AP\mathbf c}_{\text{输入、输出都用新基的坐标记录}}
+\quad\Longrightarrow\quad B=P^{-1}AP .
+\]</div>
+<div class="arithmatex">\[
+A\mathbf v_j=\lambda_j\mathbf v_j\quad(\forall j)
+\iff AP=PD
+\iff A=PDP^{-1},
+\qquad A^k=PD^kP^{-1}\quad(k\ge0).
+\]</div>
+<p>幂公式来自相邻的 <span class="arithmatex">\(P^{-1}P=I\)</span>。<strong>做题</strong>　各特征空间取基，凑齐 <span class="arithmatex">\(n\)</span> 个独立特征向量，按列顺序排 <span class="arithmatex">\(P,D\)</span>，用 <span class="arithmatex">\(AP=PD\)</span> 验证。特征多项式在所用数域完全分解时，能凑齐等价于每个根都满足 GM＝AM。</p>
+<table>
+<thead>
+<tr>
+<th>易混关系</th>
+<th>一眼可查的例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>行等价（row equivalence）与相似（similarity）</td>
+<td><span class="arithmatex">\([2]\sim[1]\)</span> 可用行倍乘得到，两者特征值不同，所以不相似。</td>
+</tr>
+<tr>
+<td>可逆与可对角化</td>
+<td><span class="arithmatex">\(\operatorname{diag}(0,1)\)</span> 已经对角化但不可逆；<span class="arithmatex">\(\begin{bmatrix}2&amp;1\\0&amp;2\end{bmatrix}\)</span> 行列式为 <span class="arithmatex">\(4\)</span>，但 GM 为 <span class="arithmatex">\(1\)</span>，不可对角化。</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_1">定义、条件与写法<a class="headerlink" href="#_1" title="Permanent link">¶</a></h3>
+<ul>
+<li>[ ] 能写出同一系统的方程组、增广矩阵、向量方程、矩阵方程四种形式。能写三种行变换及其逆操作。</li>
+<li>[ ] 能用 REF、RREF 的条件逐条识别主元，区分零行与矛盾行。含参数分母为零时能另开一支求解。</li>
+<li>[ ] 能由主元或秩判断解的数目，解释为什么任意右端相容看行、无关看列。能写出 <span class="arithmatex">\(\mathbf x_p+\mathbf x_h\)</span> 并证明解集公式的两个方向。</li>
+<li>[ ] 能写 <span class="arithmatex">\(\operatorname{Span}\)</span> 与线性无关的定义。会给一个非平凡依赖关系，也会辨别“<span class="arithmatex">\(\mathbf b\)</span> 在 span 里”与“这些列张满空间”两种问法。</li>
+<li>[ ] 能用叠加原理证明线性，或用具体输入反驳线性。从 <span class="arithmatex">\(T(\mathbf e_j)\)</span> 求标准矩阵，能解释复合顺序与列的意义。</li>
+<li>[ ] 能用 <span class="arithmatex">\(A\mathbf x=\mathbf0\)</span> 判单射、用 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 对任意右端的相容性判满射。能各举一个只单射或只满射的矩形例子。</li>
+<li>[ ] 能判断矩阵乘积是否有定义，按行列计算、分列求解、区分内积与外积。记得转置和乘积逆要反序。</li>
+<li>[ ] 能从正确的一侧乘逆矩阵解 <span class="arithmatex">\(AX=B\)</span>、<span class="arithmatex">\(XA=B\)</span>、<span class="arithmatex">\(AXB=C\)</span>。会求二阶逆与 <span class="arithmatex">\([A\mid I]\)</span>；能写出初等矩阵乘积及其逆序关系。</li>
+<li>[ ] 能从可逆矩阵定理任取一条推出另一条，尤其是“单边逆”“非零行列式”“零不是特征值”。应用时先确认 <span class="arithmatex">\(A\)</span> 为方阵。</li>
+<li>[ ] 能逐条检验子空间条件。给定参数式或齐次约束式，能选择相应方法求基。</li>
+<li>[ ] 能同时写出 <span class="arithmatex">\(\operatorname{Col}A\)</span> 和 <span class="arithmatex">\(\operatorname{Nul}A\)</span> 的基，分别核对向量分量数。列空间取原矩阵的列，零空间从齐次解读。</li>
+<li>[ ] 能求 <span class="arithmatex">\([\mathbf x]_{\mathcal B}\)</span>、由坐标还原 <span class="arithmatex">\(\mathbf x\)</span>、解释基的存在性和唯一性。应用基定理时先确认向量属于 <span class="arithmatex">\(H\)</span>，且数量恰为 <span class="arithmatex">\(\dim H\)</span>。</li>
+<li>[ ] 能用 <span class="arithmatex">\(\operatorname{rank}A+\operatorname{nullity}A=n\)</span> 与 <span class="arithmatex">\(\operatorname{rank}A\le\min(m,n)\)</span> 算维数和判可行性。能给出秩不满足可加性的反例。</li>
+<li>[ ] 能写 <span class="arithmatex">\(M_{ij}\)</span>、<span class="arithmatex">\(C_{ij}\)</span>、<span class="arithmatex">\(a_{ij}C_{ij}\)</span>，按最省的一行或列降阶。消元时能解释每个符号与倍乘因子的来源。</li>
+<li>[ ] 能区分一行乘 <span class="arithmatex">\(c\)</span> 与整阵乘 <span class="arithmatex">\(c\)</span>，会使用 <span class="arithmatex">\(\det(AB)\)</span>、<span class="arithmatex">\(\det(A^T)\)</span>、<span class="arithmatex">\(\det(A^{-1})\)</span>。会把有向面积转为实际面积。</li>
+<li>[ ] 能用 <span class="arithmatex">\(A\mathbf v=\lambda\mathbf v\)</span> 验证对应关系，用 <span class="arithmatex">\(\det(A-\lambda I)=0\)</span> 求根，用 <span class="arithmatex">\(E_\lambda\)</span> 的基表达全部方向，且知道零向量在空间里。</li>
+<li>[ ] 能分开算 AM 和 GM。能用 <span class="arithmatex">\(B=P^{-1}AP\)</span> 证明相似，也能用 GM、秩或行列式不同来否定相似。</li>
+<li>[ ] 能按所用数域判断对角化，把 <span class="arithmatex">\(P\)</span> 的每列和 <span class="arithmatex">\(D\)</span> 的对角元一一对齐，用 <span class="arithmatex">\(AP=PD\)</span> 验算，说明 <span class="arithmatex">\(PD^kP^{-1}\)</span> 对 <span class="arithmatex">\(k=0\)</span>、正整数、负整数分别需要什么条件。</li>
+</ul>
+<h3 id="_2">做过的题怎么复盘<a class="headerlink" href="#_2" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>容易卡住的地方</th>
+<th>复做时写出的中间量</th>
+<th>原记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>右端参数一变，相容性也变</td>
+<td>同一行的系数和右端一起变；系数零行对右端给出条件</td>
+<td>Quiz 1 Q9</td>
+</tr>
+<tr>
+<td>把外积看成点积</td>
+<td>先写大小 <span class="arithmatex">\((n\times1)(1\times n)\)</span>，再按 <span class="arithmatex">\(u_iv_j\)</span> 计算</td>
+<td>期中错题 Q3</td>
+</tr>
+<tr>
+<td>解矩阵方程时移因子产生符号、顺序错误</td>
+<td>写出从哪侧乘逆，保留括号，再一步步消去</td>
+<td>期中错题 Q9、Q18</td>
+</tr>
+<tr>
+<td>用同一个主元判据回答 span 和无关</td>
+<td>在矩阵上分别圈出哪些<strong>行</strong>、哪些<strong>列</strong>有主元</td>
+<td>期中错题 Q19–Q22</td>
+</tr>
+<tr>
+<td>同一个重根只有一条独立方向</td>
+<td>用参数式写出 <span class="arithmatex">\(E_\lambda\)</span> 的基，并把基的个数与 AM 对比</td>
+<td>Assignment 11、课堂对照例题</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_3">对照课程资料<a class="headerlink" href="#_3" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>知识板块</th>
+<th>课程笔记</th>
+<th>作业与记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>方程组、向量与线性无关</td>
+<td><a href="../lecture01/">§1.1</a> · <a href="../lecture02/">§1.2</a> · <a href="../lecture03/">§1.3–1.4</a> · <a href="../lecture04/">§1.5、1.7</a></td>
+<td>Assignment 1 · 2 · 3 · 4</td>
+</tr>
+<tr>
+<td>线性变换与矩阵</td>
+<td><a href="../lecture05/">§1.8–1.9</a> · <a href="../lecture06/">§2.1–2.2</a> · <a href="../lecture07/">§2.2–2.3</a></td>
+<td>Assignment 5 · 6 · 7</td>
+</tr>
+<tr>
+<td>子空间、维数与秩</td>
+<td><a href="../lecture08/">§2.8</a> · <a href="../lecture09/">§2.9</a></td>
+<td>Assignment 8</td>
+</tr>
+<tr>
+<td>行列式</td>
+<td><a href="../lecture10/">§3.1</a> · <a href="../lecture11/">§3.2</a></td>
+<td>Assignment 9 v2 · Assignment 10</td>
+</tr>
+<tr>
+<td>特征值、相似与对角化</td>
+<td><a href="../lecture12/">§5.1–5.2</a> · §5.3</td>
+<td>Assignment 11</td>
+</tr>
+<tr>
+<td>已做测验与期中复盘</td>
+<td>Practice Quizzes 1–3 · 期中答题记录</td>
+<td>期中错题分析</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_4">按题目找方法<a class="headerlink" href="#_4" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>题目在问什么</th>
+<th>第一行写什么</th>
+<th>最后交什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>方程是否有解、解几个</td>
+<td>化简 <span class="arithmatex">\([A\mid\mathbf b]\)</span></td>
+<td>相容条件、解的数目或完整参数解</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\mathbf b\)</span> 能否由若干向量组合</td>
+<td>向量作列，解 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span></td>
+<td>系数或矛盾行</td>
+</tr>
+<tr>
+<td>一组向量能否张满、是否无关</td>
+<td>向量作列，化简 <span class="arithmatex">\(A\)</span></td>
+<td>张满看主元<strong>行</strong>，无关看主元<strong>列</strong></td>
+</tr>
+<tr>
+<td>求列空间、零空间的基</td>
+<td>化简 <span class="arithmatex">\(A\)</span>，标出主元列与自由变量</td>
+<td>列空间取原列，零空间取齐次参数方向</td>
+</tr>
+<tr>
+<td>给定变换求矩阵</td>
+<td>先求各 <span class="arithmatex">\(T(\mathbf e_j)\)</span></td>
+<td>把像依次拼成列</td>
+</tr>
+<tr>
+<td>求逆或解矩阵方程</td>
+<td>写乘法方向，或化简 <span class="arithmatex">\([A\mid I]\)</span></td>
+<td>逆矩阵或未知矩阵，回乘核验</td>
+</tr>
+<tr>
+<td>求行列式</td>
+<td>先查三角结构，再找零多的行列</td>
+<td>一个数，注明换行与倍乘因子</td>
+</tr>
+<tr>
+<td>求特征值、特征空间</td>
+<td>求 <span class="arithmatex">\(\det(A-\lambda I)\)</span>，再解 <span class="arithmatex">\((A-\lambda I)\mathbf v=\mathbf0\)</span></td>
+<td>特征值、重数、各空间的基</td>
+</tr>
+<tr>
+<td>求对角化或高次幂</td>
+<td>比较各特征空间维数与根的重数</td>
+<td><span class="arithmatex">\(P,D\)</span>，验 <span class="arithmatex">\(AP=PD\)</span>，再用 <span class="arithmatex">\(PD^kP^{-1}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><a href="#systems">方程组</a> · <a href="#vectors">向量与线性无关</a> · <a href="#transformations">线性变换</a> · <a href="#matrices">矩阵与逆</a> · <a href="#spaces">子空间、基与秩</a> · <a href="#determinants">行列式</a> · <a href="#eigenvalues">特征值与相似</a> · <a href="#diagonalization">对角化</a> · <a href="#checklist">考前清单与资料索引</a></p>
+<p><a id="systems"></a></p>
+<h2 id="1_1">1. 线性方程组、消元与解集<a class="headerlink" href="#1_1" title="Permanent link">¶</a></h2>
+<h3 id="11_1">1.1 方程、矩阵与等价变换<a class="headerlink" href="#11_1" title="Permanent link">¶</a></h3>
+<p><strong>线性方程（linear equation）</strong>形如 <span class="arithmatex">\(a_1x_1+\cdots+a_nx_n=b\)</span>。在一个<strong>线性方程组（system of linear equations）</strong>里，所有方程共用同一组未知数，解是同时满足所有方程的向量。用同一个未知数顺序把系数写成<strong>系数矩阵（coefficient matrix）</strong> <span class="arithmatex">\(A=[a_{ij}]\)</span>，右端写成 <span class="arithmatex">\(\mathbf b\)</span>，两者合成<strong>增广矩阵（augmented matrix）</strong> <span class="arithmatex">\([A\mid\mathbf b]\)</span>。缺项填零。解集相同的两个方程组是<strong>等价方程组（equivalent systems）</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>初等行变换（elementary row operation）</th>
+<th>写法</th>
+<th>为什么保留解集</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>换行（row interchange）</td>
+<td><span class="arithmatex">\(R_i\leftrightarrow R_j\)</span></td>
+<td>交换方程顺序，再交换即可恢复</td>
+</tr>
+<tr>
+<td>倍乘（row scaling）</td>
+<td><span class="arithmatex">\(R_i\leftarrow cR_i\)</span>，<span class="arithmatex">\(c\ne0\)</span></td>
+<td>两边同乘非零数，逆操作乘 <span class="arithmatex">\(\frac{1}{c}\)</span></td>
+</tr>
+<tr>
+<td>行替换（row replacement）</td>
+<td><span class="arithmatex">\(R_i\leftarrow R_i+cR_j\)</span>，<span class="arithmatex">\(i\ne j\)</span></td>
+<td>用另一条仍然保留的方程作加法，逆操作减去 <span class="arithmatex">\(cR_j\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>两个矩阵能通过一串初等行变换互相得到，称为<strong>行等价（row equivalent）</strong>。解方程组时对增广矩阵的整行做运算，右端 <span class="arithmatex">\(\mathbf b\)</span> 同步改变。先自上而下消去主元下方得到阶梯形并回代，叫<strong>高斯消元（Gaussian elimination）</strong>。再向上消去主元上方并把主元归一，可得到行最简形，这是 <strong>Gauss–Jordan elimination</strong>。</p>
+<h3 id="12-refrref">1.2 REF、RREF 与主元<a class="headerlink" href="#12-refrref" title="Permanent link">¶</a></h3>
+<p><strong>行阶梯形（row echelon form, REF）</strong>满足三条：零行在底部，每个更低非零行的首个非零元都在上一行的首个非零元右边，每个首非零元下方全为零。<strong>行最简形（reduced row echelon form, RREF）</strong>还要求每个首元是 <span class="arithmatex">\(1\)</span>，并且是所在列唯一的非零元。同一个矩阵的 REF 可以有多个，RREF 唯一。</p>
+<p><strong>主元位置（pivot position）</strong>由 RREF 的首个 <span class="arithmatex">\(1\)</span> 的位置确定，所在列叫<strong>主元列（pivot column）</strong>。REF 中的首元也能定位同一组主元位置。系数矩阵主元列对应<strong>基本变量（basic variable）</strong>，其余变量是<strong>自由变量（free variable）</strong>。增广列的主元对应矛盾行。</p>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\([A\mid\mathbf b]\)</span> 消元结果</th>
+<th>结论与最后写法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有 <span class="arithmatex">\([0\ \cdots\ 0\mid d]\)</span>，<span class="arithmatex">\(d\ne0\)</span></td>
+<td><span class="arithmatex">\(0=d\)</span>，不相容（inconsistent），无解</td>
+</tr>
+<tr>
+<td>无矛盾且系数列都有主元</td>
+<td>相容（consistent），唯一解</td>
+</tr>
+<tr>
+<td>无矛盾且有自由变量</td>
+<td>相容，无穷多解。给每个自由变量独立参数，回代基本变量</td>
+</tr>
+</tbody>
+</table>
+<p>秩版本是 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 相容 <span class="arithmatex">\(\Longleftrightarrow\operatorname{rank}A=\operatorname{rank}[A\mid\mathbf b]\)</span>。固定右端时，系数矩阵里出现零行只说明少了一条独立约束，仍需读同一行的增广项。右端任意都相容，才需要系数矩阵<strong>每一行</strong>都有主元。</p>
+<p><strong>含参数题通式。</strong> 消到形如 <span class="arithmatex">\(p(h)x_j=q(h)\)</span> 时，分 <span class="arithmatex">\(p(h)\ne0\)</span> 与 <span class="arithmatex">\(p(h)=0\)</span>。前者用 <span class="arithmatex">\(x_j=\frac{q(h)}{p(h)}\)</span> 消元，后者代回检查 <span class="arithmatex">\(q(h)\)</span>：非零则矛盾，为零则靠其余主元确定解集。若消元时已经除过含参数的式子，记下它的零点并单独重算。</p>
+<p><strong>Quiz 1 Q9。</strong> 第三行系数正好是第一行的相反数。做 <span class="arithmatex">\(R_3\leftarrow R_3+R_1\)</span> 后，最后一条方程成为 <span class="arithmatex">\(0=k+10\)</span>。因此 <span class="arithmatex">\(\boxed{k=-10}\)</span>。此时前两行仍独立，所以第三行是唯一需要检查的相容条件。</p>
+<h3 id="13_1">1.3 齐次解、特解与参数向量式<a class="headerlink" href="#13_1" title="Permanent link">¶</a></h3>
+<p><strong>齐次方程组（homogeneous system）</strong> <span class="arithmatex">\(A\mathbf x=\mathbf0\)</span> 总有<strong>平凡解（trivial solution）</strong> <span class="arithmatex">\(\mathbf x=\mathbf0\)</span>。有自由变量 <span class="arithmatex">\(\Longleftrightarrow\)</span> 存在<strong>非平凡解（nontrivial solution）</strong>。若 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 相容，任选一个<strong>特解（particular solution）</strong> <span class="arithmatex">\(\mathbf x_p\)</span>，所有解为</p>
+<div class="arithmatex">\[
+\mathbf x=\mathbf x_p+\mathbf x_h,\qquad \mathbf x_h\in\operatorname{Nul}A.
+\]</div>
+<p>这是<strong>参数向量形式（parametric vector form）</strong>的来源。任意解 <span class="arithmatex">\(\mathbf x\)</span> 与 <span class="arithmatex">\(\mathbf x_p\)</span> 满足 <span class="arithmatex">\(A(\mathbf x-\mathbf x_p)=\mathbf b-\mathbf b=\mathbf0\)</span>。反过来，对任何齐次解都有 <span class="arithmatex">\(A(\mathbf x_p+\mathbf x_h)=\mathbf b+\mathbf0\)</span>。因此齐次解集给出可移动的方向，特解决定从哪里开始。几何上，有解的非齐次系统把同一个齐次解集平移到 <span class="arithmatex">\(\mathbf x_p\)</span>，可以是一点、一条直线或更高维的仿射集合（affine set）。<span class="arithmatex">\(\mathbf b\ne\mathbf0\)</span> 时平移后的解集不经过原点。</p>
+<p><strong>写法。</strong> 先找自由变量 <span class="arithmatex">\(s_1,\ldots,s_k\)</span>，按分量写出所有未知数。把常数项组成 <span class="arithmatex">\(\mathbf x_p\)</span>，把每个参数的系数组成一个向量 <span class="arithmatex">\(\mathbf v_i\)</span>，得到 <span class="arithmatex">\(\mathbf x=\mathbf x_p+s_1\mathbf v_1+\cdots+s_k\mathbf v_k\)</span>，并注明 <span class="arithmatex">\(s_i\in\mathbb R\)</span>。</p>
+<h3 id="1assignment-415-q2">例 1｜判断哪些右端有解，再写出全部解（Assignment 4，§1.5 Q2）<a class="headerlink" href="#1assignment-415-q2" title="Permanent link">¶</a></h3>
+<div class="arithmatex">\[
+A=\begin{bmatrix}2&amp;-6&amp;-6&amp;18\\3&amp;-9&amp;-9&amp;27\end{bmatrix},\qquad
+\mathbf b=(b_1,b_2)^T.
+\]</div>
+<ol>
+<li><strong>Eliminate the second row.</strong> Apply <span class="arithmatex">\(R_2\leftarrow R_2-\frac{3}{2}R_1\)</span>. The second equation becomes <span class="arithmatex">\(0=b_2-\frac{3}{2}b_1\)</span>.</li>
+<li><strong>Read the first equation.</strong> When <span class="arithmatex">\(b_2=\frac{3}{2}b_1\)</span>, divide the first row by <span class="arithmatex">\(2\)</span> to obtain <span class="arithmatex">\(x_1-3x_2-3x_3+9x_4=\frac{b_1}{2}\)</span>.</li>
+<li><strong>Choose the free variables.</strong> Let <span class="arithmatex">\(x_2=s,\ x_3=t,\ x_4=u\)</span> and solve for <span class="arithmatex">\(x_1\)</span>.</li>
+</ol>
+<p><strong>答案</strong></p>
+<div class="arithmatex">\[
+\boxed{b_2=\frac{3}{2}b_1}
+\qquad
+\boxed{\mathbf x=
+\begin{bmatrix}\frac{b_1}{2}\\0\\0\\0\end{bmatrix}
++s\begin{bmatrix}3\\1\\0\\0\end{bmatrix}
++t\begin{bmatrix}3\\0\\1\\0\end{bmatrix}
++u\begin{bmatrix}-9\\0\\0\\1\end{bmatrix}},\qquad s,t,u\in\mathbb R.
+\]</div>
+<p><strong>中文解析。</strong> 系数的第二行是第一行的 <span class="arithmatex">\(\frac{3}{2}\)</span> 倍，所以两个方程要同时成立，右端也得有同样的倍数关系。满足条件后只剩一个独立方程，四个未知数中有三个可以自由选。取 <span class="arithmatex">\(\mathbf b=\mathbf0\)</span> 并令 <span class="arithmatex">\((s,t,u)=(1,0,0)\)</span>，就得到题目要求的一个非平凡解 <span class="arithmatex">\((3,1,0,0)^T\)</span>。</p>
+<p><a id="vectors"></a></p>
+<h2 id="2_1">2. 向量方程、张成与线性无关<a class="headerlink" href="#2_1" title="Permanent link">¶</a></h2>
+<h3 id="21">2.1 同一道题的四种写法<a class="headerlink" href="#21" title="Permanent link">¶</a></h3>
+<p><span class="arithmatex">\(\mathbb R^n\)</span> 的向量（vector）用 <span class="arithmatex">\(n\)</span> 个实分量表示。向量相等要求对应分量相等。加法、标量乘法（scalar multiplication）逐分量进行，遵守交换律、结合律和分配律。实平面中可用从原点出发的箭头表示向量，<span class="arithmatex">\(\mathbf u+\mathbf v\)</span> 是以 <span class="arithmatex">\(\mathbf u,\mathbf v\)</span> 为邻边的平行四边形的对角线（parallelogram rule）。</p>
+<p>设 <span class="arithmatex">\(A=[\mathbf a_1\ \cdots\ \mathbf a_n]\)</span>。下面四种写法描述同一组未知系数 <span class="arithmatex">\(x_j\)</span>：</p>
+<div class="arithmatex">\[
+\begin{array}{rl}
+\text{方程组} &amp; \displaystyle\sum_{j=1}^n a_{ij}x_j=b_i,\quad i=1,\ldots,m\\
+\text{增广矩阵} &amp; [A\mid\mathbf b]\\
+\text{向量方程} &amp; x_1\mathbf a_1+\cdots+x_n\mathbf a_n=\mathbf b\\
+\text{矩阵方程} &amp; A\mathbf x=\mathbf b
+\end{array}
+\]</div>
+<p>计算 <span class="arithmatex">\(A\mathbf x\)</span> 时，可以用<strong>列组合法（column combination rule）</strong>算 <span class="arithmatex">\(x_1\mathbf a_1+\cdots+x_n\mathbf a_n\)</span>，也可以用<strong>行向量法（row-vector rule）</strong>算分量 <span class="arithmatex">\((A\mathbf x)_i=\sum_j a_{ij}x_j\)</span>。前者便于解释结果落在哪里，后者便于按行计算；<span class="arithmatex">\(\mathbf x\)</span> 有 <span class="arithmatex">\(n\)</span> 个分量，结果有 <span class="arithmatex">\(m\)</span> 个分量。</p>
+<h3 id="22">2.2 线性组合、成员判定与张满<a class="headerlink" href="#22" title="Permanent link">¶</a></h3>
+<p><strong>线性组合（linear combination）</strong>是 <span class="arithmatex">\(\sum_{i=1}^p c_i\mathbf v_i\)</span>。让所有 <span class="arithmatex">\(c_i\)</span> 在实数中任取，得到<strong>张成空间（span）</strong>：</p>
+<div class="arithmatex">\[
+\operatorname{Span}\{\mathbf v_1,\ldots,\mathbf v_p\}
+=\left\{\sum_{i=1}^p c_i\mathbf v_i:c_1,\ldots,c_p\in\mathbb R\right\}.
+\]</div>
+<p>所有生成向量为零时，张成空间是 <span class="arithmatex">\(\{\mathbf0\}\)</span>。一个非零向量张成过原点的直线，两个不成比例的向量张成过原点的平面。这个集合总包含原点，因为可以把所有系数取零。</p>
+<ul>
+<li><strong>某个 <span class="arithmatex">\(\mathbf b\)</span> 在不在？</strong> 检查 <span class="arithmatex">\([A\mid\mathbf b]\)</span> 是否相容。相容时，一组解就是一组表示系数。同一个 <span class="arithmatex">\(\mathbf b\)</span> 可能有不同系数。</li>
+<li><strong>是否张满 <span class="arithmatex">\(\mathbb R^m\)</span>？</strong> <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 对<strong>每个</strong> <span class="arithmatex">\(\mathbf b\in\mathbb R^m\)</span> 都相容 <span class="arithmatex">\(\Longleftrightarrow\)</span> 每个 <span class="arithmatex">\(\mathbf b\)</span> 都可由原列组合 <span class="arithmatex">\(\Longleftrightarrow\operatorname{Col}A=\mathbb R^m\Longleftrightarrow A\)</span> 每行有主元。理由是每行有主元就不会出现左侧全零的方程；若有零行，则行变换可逆，可以选一个右端让该行化简后的右端非零。</li>
+<li><strong>刻画哪些 <span class="arithmatex">\(\mathbf b\)</span> 可达？</strong> 在 <span class="arithmatex">\([A\mid\mathbf b]\)</span> 中保留 <span class="arithmatex">\(b_i\)</span> 为符号，写出系数零行对右端的条件。也可直接写 <span class="arithmatex">\(\mathbf b\)</span> 在原列的张成空间里。</li>
+</ul>
+<h3 id="23">2.3 线性无关与线性相关<a class="headerlink" href="#23" title="Permanent link">¶</a></h3>
+<p><span class="arithmatex">\(\{\mathbf v_1,\ldots,\mathbf v_p\}\)</span> <strong>线性无关（linearly independent）</strong>，是指</p>
+<div class="arithmatex">\[
+c_1\mathbf v_1+\cdots+c_p\mathbf v_p=\mathbf0\quad\Longrightarrow\quad c_1=\cdots=c_p=0.
+\]</div>
+<p>若存在一组<strong>不全为零</strong>的系数使等式成立，就<strong>线性相关（linearly dependent）</strong>。这些系数给出依赖关系（dependence relation）。任选一个非零系数 <span class="arithmatex">\(c_j\)</span> 并移项，即可把对应向量写成其余向量的组合；反过来，此种表示移到同一边就得到非平凡关系。若集合有序且首向量非零，可选非零系数中下标最大的一个，把该向量写成在它之前的向量的组合。</p>
+<p><strong>常考速判。</strong> 含零向量、重复向量或成比例的两个向量，都会相关。两个非零向量无关当且仅当不成比例。<span class="arithmatex">\(\mathbb R^m\)</span> 中超过 <span class="arithmatex">\(m\)</span> 个向量必相关，因为系数矩阵的列数大于行数，必有自由变量。少于 <span class="arithmatex">\(m\)</span> 个向量也可能相关，要按定义或主元判断。</p>
+<p><strong>解题通式。</strong> 按题目顺序把向量作列组成 <span class="arithmatex">\(A\)</span>，解 <span class="arithmatex">\(A\mathbf c=\mathbf0\)</span>。每列有主元，只有零系数，故无关。若题目还要写一条关系，就取一个自由变量为 <span class="arithmatex">\(1\)</span>、其余自由变量为 <span class="arithmatex">\(0\)</span>，算出完整系数再写成向量等式。所有表示的唯一性来自这个判据：若 <span class="arithmatex">\(A\mathbf c=A\mathbf d\)</span>，差向量 <span class="arithmatex">\(\mathbf c-\mathbf d\)</span> 落在零空间中。</p>
+<h3 id="2quiz-1-q13">例 2｜用矩阵乘法读出线性组合（Quiz 1 Q13）<a class="headerlink" href="#2quiz-1-q13" title="Permanent link">¶</a></h3>
+<p><strong>Compute by rows.</strong> For <span class="arithmatex">\(A=\begin{bmatrix}6&amp;6&amp;5\\-9&amp;-7&amp;0\end{bmatrix}\)</span> and <span class="arithmatex">\(\mathbf x=(-2,3,-2)^T\)</span>,</p>
+<div class="arithmatex">\[
+A\mathbf x=\begin{bmatrix}
+6(-2)+6(3)+5(-2)\\
+(-9)(-2)+(-7)(3)+0(-2)
+\end{bmatrix}=\boxed{\begin{bmatrix}-4\\-3\end{bmatrix}}.
+\]</div>
+<p><strong>中文解析。</strong> 同一计算也读作 <span class="arithmatex">\(-2\mathbf a_1+3\mathbf a_2-2\mathbf a_3=(-4,-3)^T\)</span>。所以该右端在列空间里，而且 <span class="arithmatex">\((-2,3,-2)^T\)</span> 是一组表示系数。这里有三个输入分量、两个输出分量，符号与维数都能逐项核对。</p>
+<p><a id="transformations"></a></p>
+<h2 id="3_1">3. 线性变换、标准矩阵与几何操作<a class="headerlink" href="#3_1" title="Permanent link">¶</a></h2>
+<h3 id="31">3.1 线性、像、原像与标准矩阵<a class="headerlink" href="#31" title="Permanent link">¶</a></h3>
+<p>变换（transformation）<span class="arithmatex">\(T:\mathbb R^n\to\mathbb R^m\)</span> 把<strong>定义域（domain）</strong>中的每个输入送到<strong>陪域（codomain）</strong>中的一个输出。<span class="arithmatex">\(T(\mathbf x)\)</span> 是 <span class="arithmatex">\(\mathbf x\)</span> 的<strong>像（image）</strong>，满足 <span class="arithmatex">\(T(\mathbf x)=\mathbf b\)</span> 的所有 <span class="arithmatex">\(\mathbf x\)</span> 是 <span class="arithmatex">\(\mathbf b\)</span> 的<strong>原像（preimages）</strong>。所有实际输出构成<strong>值域（range）</strong>，值域可以小于陪域。</p>
+<p><span class="arithmatex">\(T\)</span> <strong>线性（linear）</strong>指同时满足</p>
+<div class="arithmatex">\[
+T(\mathbf u+\mathbf v)=T(\mathbf u)+T(\mathbf v),\qquad T(c\mathbf u)=cT(\mathbf u).
+\]</div>
+<p>也可一次证明 <span class="arithmatex">\(T(c\mathbf u+d\mathbf v)=cT(\mathbf u)+dT(\mathbf v)\)</span>，称为<strong>叠加原理（superposition）</strong>。线性必有 <span class="arithmatex">\(T(\mathbf0)=\mathbf0\)</span>，因此 <span class="arithmatex">\(T(\mathbf0)\ne\mathbf0\)</span> 可直接否定线性。若 <span class="arithmatex">\(T(\mathbf0)=\mathbf0\)</span>，仍需检查加法和数乘，例如 <span class="arithmatex">\(T(x)=x^2\)</span> 过原点但 <span class="arithmatex">\(T(2)\ne2T(1)\)</span>。</p>
+<p>标准基（standard basis）<span class="arithmatex">\(\mathbf e_1,\ldots,\mathbf e_n\)</span> 是 <span class="arithmatex">\(I_n\)</span> 的列，每个 <span class="arithmatex">\(\mathbf x=\sum_jx_j\mathbf e_j\)</span>。由线性可知</p>
+<div class="arithmatex">\[
+T(\mathbf x)=\sum_{j=1}^n x_j T(\mathbf e_j)=A\mathbf x,\qquad
+A=[T(\mathbf e_1)\ \cdots\ T(\mathbf e_n)].
+\]</div>
+<p><span class="arithmatex">\(A\)</span> 是唯一的<strong>标准矩阵（standard matrix）</strong>。第 <span class="arithmatex">\(j\)</span> 列是第 <span class="arithmatex">\(j\)</span> 个输入基向量的像。若题目给了一组非标准输入 <span class="arithmatex">\(\mathbf u_1,\ldots,\mathbf u_n\)</span> 的像，且输入确实构成基，设 <span class="arithmatex">\(U=[\mathbf u_1\ \cdots\ \mathbf u_n]\)</span>、<span class="arithmatex">\(Y=[T(\mathbf u_1)\ \cdots\ T(\mathbf u_n)]\)</span>，则 <span class="arithmatex">\(AU=Y\)</span>，从右乘 <span class="arithmatex">\(U^{-1}\)</span> 得 <span class="arithmatex">\(A=YU^{-1}\)</span>。</p>
+<h4 id="amathbf-xmathbf-b_1">线性变换与矩阵方程 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span><a class="headerlink" href="#amathbf-xmathbf-b_1" title="Permanent link">¶</a></h4>
+<p>对于任意线性变换 <span class="arithmatex">\(T:\mathbb R^n\to\mathbb R^m\)</span>，存在唯一的标准矩阵 <span class="arithmatex">\(A\in\mathbb R^{m\times n}\)</span>，使得</p>
+<div class="arithmatex">\[
+\boxed{T(\mathbf x)=A\mathbf x=\mathbf b},
+\qquad
+\underbrace{\mathbf x\in\mathbb R^n}_{\text{输入（input）}}
+\xrightarrow{\quad A\quad}
+\underbrace{\mathbf b\in\mathbb R^m}_{\text{输出（output）}}.
+\]</div>
+<p>例如</p>
+<div class="arithmatex">\[
+T\left(\begin{bmatrix}x_1\\x_2\end{bmatrix}\right)
+=\begin{bmatrix}2x_1+x_2\\3x_2\end{bmatrix}
+=\underbrace{\begin{bmatrix}2&amp;1\\0&amp;3\end{bmatrix}}_A
+\begin{bmatrix}x_1\\x_2\end{bmatrix}.
+\]</div>
+<p>给定输入 <span class="arithmatex">\(\mathbf x=(1,2)^T\)</span>，输出为 <span class="arithmatex">\(\mathbf b=(4,6)^T\)</span>。</p>
+<p><strong>题型对应表</strong>　线性变换的常见计算都可以写成 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span>。</p>
+<table>
+<thead>
+<tr>
+<th>题目</th>
+<th>已知什么</th>
+<th>求什么或判断什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>求像（Image）</td>
+<td><span class="arithmatex">\(A,\mathbf x\)</span></td>
+<td>求 <span class="arithmatex">\(\mathbf b=A\mathbf x\)</span></td>
+</tr>
+<tr>
+<td>求原像（Preimage）</td>
+<td><span class="arithmatex">\(A,\mathbf b\)</span></td>
+<td>解 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span>，求所有满足条件的 <span class="arithmatex">\(\mathbf x\)</span></td>
+</tr>
+<tr>
+<td>求标准矩阵（Standard Matrix）</td>
+<td><span class="arithmatex">\(T\)</span> 的变换规则</td>
+<td>求 <span class="arithmatex">\(A=[T(\mathbf e_1)\ \cdots\ T(\mathbf e_n)]\)</span></td>
+</tr>
+<tr>
+<td>求值域（Range）</td>
+<td><span class="arithmatex">\(A\)</span></td>
+<td>所有可能的输出 <span class="arithmatex">\(\mathbf b\)</span>，即 <span class="arithmatex">\(\operatorname{Col}A\)</span></td>
+</tr>
+<tr>
+<td>求核（Kernel）</td>
+<td><span class="arithmatex">\(A,\mathbf b=\mathbf0\)</span></td>
+<td>所有满足 <span class="arithmatex">\(A\mathbf x=\mathbf0\)</span> 的输入，即 <span class="arithmatex">\(\operatorname{Nul}A\)</span></td>
+</tr>
+<tr>
+<td>判断单射（One-to-One）</td>
+<td><span class="arithmatex">\(A\)</span></td>
+<td><span class="arithmatex">\(A\mathbf x=\mathbf0\)</span> 是否只有平凡解；同一可达输出是否只有一个输入</td>
+</tr>
+<tr>
+<td>判断满射（Onto）</td>
+<td><span class="arithmatex">\(A\)</span></td>
+<td>对每个 <span class="arithmatex">\(\mathbf b\in\mathbb R^m\)</span>，<span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 是否有解</td>
+</tr>
+<tr>
+<td>求逆变换（Inverse Transformation）</td>
+<td><span class="arithmatex">\(T\)</span> 的可逆标准矩阵 <span class="arithmatex">\(A\)</span></td>
+<td><span class="arithmatex">\(\mathbf x=T^{-1}(\mathbf b)=A^{-1}\mathbf b\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>从数字格子的角度理解，<span class="arithmatex">\(A\)</span> 的列是拼接时使用的数字列，<span class="arithmatex">\(\mathbf x\)</span> 是各列的权重表，<span class="arithmatex">\(T(\mathbf x)=\sum_jx_j\mathbf a_j\)</span> 就是拼接完成后的数字列 <span class="arithmatex">\(\mathbf b\)</span>。</p>
+<h3 id="32">3.2 单射、满射与复合<a class="headerlink" href="#32" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>性质</th>
+<th>定义</th>
+<th>用标准矩阵判定</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>单射（one-to-one, injective）</td>
+<td><span class="arithmatex">\(T(\mathbf u)=T(\mathbf v)\Rightarrow\mathbf u=\mathbf v\)</span></td>
+<td>每<strong>列</strong>有主元，<span class="arithmatex">\(\operatorname{Nul}A=\{\mathbf0\}\)</span></td>
+<td><span class="arithmatex">\(T(\mathbf u)=T(\mathbf v)\)</span> 等价于 <span class="arithmatex">\(A(\mathbf u-\mathbf v)=0\)</span></td>
+</tr>
+<tr>
+<td>满射（onto, surjective）</td>
+<td><span class="arithmatex">\(\forall\mathbf b\in\mathbb R^m,\ \exists\mathbf x:\ T(\mathbf x)=\mathbf b\)</span></td>
+<td>每<strong>行</strong>有主元，<span class="arithmatex">\(\operatorname{Col}A=\mathbb R^m\)</span></td>
+<td>每个右端的方程都要相容</td>
+</tr>
+<tr>
+<td>双射（bijective）</td>
+<td>每个输出恰有一个原像</td>
+<td>主元数等于 <span class="arithmatex">\(m\)</span> 也等于 <span class="arithmatex">\(n\)</span></td>
+<td>满射给存在，单射给唯一</td>
+</tr>
+</tbody>
+</table>
+<p>从 <span class="arithmatex">\(\mathbb R^3\)</span> 到 <span class="arithmatex">\(\mathbb R^2\)</span> 的坐标投影 <span class="arithmatex">\((x,y,z)\mapsto(x,y)\)</span> 满射，但有自由变量 <span class="arithmatex">\(z\)</span>，所以非单射。从 <span class="arithmatex">\(\mathbb R^2\)</span> 到 <span class="arithmatex">\(\mathbb R^3\)</span> 的嵌入 <span class="arithmatex">\((x,y)\mapsto(x,y,0)\)</span> 单射，但无法得到第三分量非零的输出。线性变换<strong>先</strong>做 <span class="arithmatex">\(T\)</span>（矩阵 <span class="arithmatex">\(A\)</span>），<strong>再</strong>做 <span class="arithmatex">\(S\)</span>（矩阵 <span class="arithmatex">\(B\)</span>）时，<span class="arithmatex">\(S(T(\mathbf x))=B(A\mathbf x)=(BA)\mathbf x\)</span>。</p>
+<h3 id="33">3.3 常用几何变换<a class="headerlink" href="#33" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>变换</th>
+<th>向量的像</th>
+<th>标准矩阵或求法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>关于 <span class="arithmatex">\(x_1\)</span> 轴反射（reflection）</td>
+<td><span class="arithmatex">\((x,y)\mapsto(x,-y)\)</span></td>
+<td><span class="arithmatex">\(\operatorname{diag}(1,-1)\)</span></td>
+</tr>
+<tr>
+<td>关于 <span class="arithmatex">\(x_2\)</span> 轴反射</td>
+<td><span class="arithmatex">\((x,y)\mapsto(-x,y)\)</span></td>
+<td><span class="arithmatex">\(\operatorname{diag}(-1,1)\)</span></td>
+</tr>
+<tr>
+<td>关于 <span class="arithmatex">\(y=x\)</span> 反射</td>
+<td><span class="arithmatex">\((x,y)\mapsto(y,x)\)</span></td>
+<td><span class="arithmatex">\(\begin{bmatrix}0&amp;1\\1&amp;0\end{bmatrix}\)</span></td>
+</tr>
+<tr>
+<td>关于 <span class="arithmatex">\(y=-x\)</span> 反射</td>
+<td><span class="arithmatex">\((x,y)\mapsto(-y,-x)\)</span></td>
+<td><span class="arithmatex">\(\begin{bmatrix}0&amp;-1\\-1&amp;0\end{bmatrix}\)</span></td>
+</tr>
+<tr>
+<td>中心反射</td>
+<td><span class="arithmatex">\((x,y)\mapsto(-x,-y)\)</span></td>
+<td><span class="arithmatex">\(-I_2\)</span></td>
+</tr>
+<tr>
+<td>投影（projection）到 <span class="arithmatex">\(x_1x_2\)</span> 平面</td>
+<td><span class="arithmatex">\((x,y,z)\mapsto(x,y,0)\)</span></td>
+<td><span class="arithmatex">\(\operatorname{diag}(1,1,0)\)</span>，输出仍在 <span class="arithmatex">\(\mathbb R^3\)</span></td>
+</tr>
+<tr>
+<td>绕原点逆时针旋转（counterclockwise rotation）<span class="arithmatex">\(\theta\)</span></td>
+<td><span class="arithmatex">\(\mathbf e_1\mapsto(\cos\theta,\sin\theta)^T\)</span>，<span class="arithmatex">\(\mathbf e_2\mapsto(-\sin\theta,\cos\theta)^T\)</span></td>
+<td><span class="arithmatex">\(\begin{bmatrix}\cos\theta&amp;-\sin\theta\\\sin\theta&amp;\cos\theta\end{bmatrix}\)</span></td>
+</tr>
+<tr>
+<td>水平剪切（horizontal shear）</td>
+<td><span class="arithmatex">\((x,y)\mapsto(x+ky,y)\)</span></td>
+<td><span class="arithmatex">\(\begin{bmatrix}1&amp;k\\0&amp;1\end{bmatrix}\)</span></td>
+</tr>
+<tr>
+<td>沿坐标轴缩放（scaling）</td>
+<td><span class="arithmatex">\((x,y)\mapsto(ax,by)\)</span></td>
+<td><span class="arithmatex">\(\operatorname{diag}(a,b)\)</span></td>
+</tr>
+</tbody>
+</table>
+<h3 id="3assignment-519-q3">例 3｜逐列追踪两次反射（Assignment 5，§1.9 Q3）<a class="headerlink" href="#3assignment-519-q3" title="Permanent link">¶</a></h3>
+<ol>
+<li><strong>Track <span class="arithmatex">\(\mathbf e_1\)</span>.</strong> Reflect across <span class="arithmatex">\(y=x\)</span>: <span class="arithmatex">\((1,0)^T\mapsto(0,1)^T\)</span>. Reflect this output across the vertical axis: <span class="arithmatex">\((0,1)^T\mapsto(0,1)^T\)</span>.</li>
+<li><strong>Track <span class="arithmatex">\(\mathbf e_2\)</span>.</strong> The same two reflections send <span class="arithmatex">\((0,1)^T\mapsto(1,0)^T\mapsto(-1,0)^T\)</span>.</li>
+<li><strong>Use those images as columns.</strong> The first column gives <span class="arithmatex">\(\cos\theta=0\)</span>, <span class="arithmatex">\(\sin\theta=1\)</span>.</li>
+</ol>
+<p><strong>答案</strong>　<span class="arithmatex">\(\boxed{A=\begin{bmatrix}0&amp;-1\\1&amp;0\end{bmatrix}}\)</span>，即逆时针旋转 <span class="arithmatex">\(\boxed{\theta=\frac{\pi}{2}\ (90^\circ)}\)</span>。</p>
+<p><strong>中文解析。</strong> 第一次反射交换坐标，第二次反射只把当时的横坐标变号，所以整体是 <span class="arithmatex">\((x,y)\mapsto(-y,x)\)</span>。整列追踪能把几何顺序和矩阵乘法顺序对应起来。先关于纵轴反射再交换坐标，则会得到相反方向的旋转。</p>
+<p><a id="matrices"></a></p>
+<h2 id="4_1">4. 矩阵运算、逆矩阵与可逆矩阵定理<a class="headerlink" href="#4_1" title="Permanent link">¶</a></h2>
+<h3 id="41">4.1 矩阵大小、乘法、转置与幂<a class="headerlink" href="#41" title="Permanent link">¶</a></h3>
+<p><span class="arithmatex">\(a_{ij}\)</span> 是第 <span class="arithmatex">\(i\)</span> 行第 <span class="arithmatex">\(j\)</span> 列的元素。<span class="arithmatex">\(A=B\)</span> 要求同尺寸且对应元素相等。加减法要求同尺寸，数乘 <span class="arithmatex">\(cA=[ca_{ij}]\)</span> 作用于所有元素。<strong>主对角线（main diagonal）</strong>是 <span class="arithmatex">\(a_{11},a_{22},\ldots\)</span>。主对角线外全零的方阵叫<strong>对角矩阵（diagonal matrix）</strong>。<span class="arithmatex">\(I_n=\operatorname{diag}(1,\ldots,1)\)</span> 是<strong>单位矩阵（identity matrix）</strong>。对 <span class="arithmatex">\(A\)</span> 为 <span class="arithmatex">\(m\times n\)</span>，有 <span class="arithmatex">\(I_mA=AI_n=A\)</span>。</p>
+<p>设 <span class="arithmatex">\(A\)</span> 为 <span class="arithmatex">\(m\times n\)</span>，<span class="arithmatex">\(B\)</span> 为 <span class="arithmatex">\(n\times p\)</span>。<span class="arithmatex">\(AB\)</span> 的大小是 <span class="arithmatex">\(m\times p\)</span>，且有三个等价视角：</p>
+<div class="arithmatex">\[
+(AB)_{ij}=\sum_{k=1}^n a_{ik}b_{kj},\qquad
+AB=[A\mathbf b_1\ \cdots\ A\mathbf b_p],\qquad
+AB=\sum_{k=1}^n\mathbf a_k B_{k,:}.
+\]</div>
+<p>第一式取左阵第 <span class="arithmatex">\(i\)</span> 行与右阵第 <span class="arithmatex">\(j\)</span> 列做内积（dot product）。第二式把右阵每一列看成单独的输入向量。第三式每一项是左阵一列乘右阵一行的<strong>外积（outer product）</strong>，每项都是 <span class="arithmatex">\(m\times p\)</span>。对列向量 <span class="arithmatex">\(\mathbf u,\mathbf v\in\mathbb R^n\)</span>，<span class="arithmatex">\(\mathbf u^T\mathbf v\)</span> 是标量，<span class="arithmatex">\(\mathbf u\mathbf v^T\)</span> 是 <span class="arithmatex">\(n\times n\)</span>，元素为 <span class="arithmatex">\(u_iv_j\)</span>。</p>
+<ul>
+<li><strong>乘法法则。</strong> 在表达式有定义时，<span class="arithmatex">\((AB)C=A(BC)\)</span>、<span class="arithmatex">\(A(B+C)=AB+AC\)</span>、<span class="arithmatex">\((A+B)C=AC+BC\)</span>、<span class="arithmatex">\(c(AB)=(cA)B=A(cB)\)</span>。乘法一般不交换。<span class="arithmatex">\(A=\operatorname{diag}(1,0)\)</span>、<span class="arithmatex">\(B=\operatorname{diag}(0,1)\)</span> 都非零，但 <span class="arithmatex">\(AB=0\)</span>。矩阵约掉某个因子前，先写出足够条件，如该因子可逆。</li>
+<li><strong>转置（transpose）。</strong> 若 <span class="arithmatex">\(A\)</span> 为 <span class="arithmatex">\(m\times n\)</span>，则 <span class="arithmatex">\(A^T\)</span> 为 <span class="arithmatex">\(n\times m\)</span>，且 <span class="arithmatex">\((A^T)_{ij}=a_{ji}\)</span>。<span class="arithmatex">\((A^T)^T=A\)</span>，<span class="arithmatex">\((A+B)^T=A^T+B^T\)</span>，<span class="arithmatex">\((cA)^T=cA^T\)</span>，<span class="arithmatex">\((AB)^T=B^TA^T\)</span>。最后一条可由 <span class="arithmatex">\((AB)_{ji}=\sum_k a_{jk}b_{ki}\)</span> 检查。满足 <span class="arithmatex">\(A^T=A\)</span> 的方阵叫<strong>对称矩阵（symmetric matrix）</strong>，例如 <span class="arithmatex">\(A^TA\)</span> 与 <span class="arithmatex">\(AA^T\)</span> 都是对称矩阵。</li>
+<li><strong>幂（matrix powers）。</strong> 方阵 <span class="arithmatex">\(A^0=I\)</span>，<span class="arithmatex">\(A^k\)</span> 表示 <span class="arithmatex">\(k\)</span> 个 <span class="arithmatex">\(A\)</span> 相乘。正整数指数有 <span class="arithmatex">\(A^pA^q=A^{p+q}\)</span> 和 <span class="arithmatex">\((A^p)^q=A^{pq}\)</span>。<span class="arithmatex">\(A\)</span> 可逆时 <span class="arithmatex">\((A^{-1})^k=A^{-k}\)</span>。展开 <span class="arithmatex">\((A+B)^2=A^2+AB+BA+B^2\)</span>，只有 <span class="arithmatex">\(AB=BA\)</span> 时才能合并两个中间项。<span class="arithmatex">\((AB)^2=ABAB\)</span>，交换中间两因子需要 <span class="arithmatex">\(BA=AB\)</span>。</li>
+</ul>
+<p><strong>期中 Q3 快练。</strong> 对 <span class="arithmatex">\(\mathbf u=(-5,7,8)^T\)</span>、<span class="arithmatex">\(\mathbf v=(7,1,-6)^T\)</span>，第 <span class="arithmatex">\(i\)</span> 行是 <span class="arithmatex">\(u_i\mathbf v^T\)</span>。依次用 <span class="arithmatex">\(-5,7,8\)</span> 乘行向量 <span class="arithmatex">\((7,1,-6)\)</span>，得
+$$
+\boxed{\mathbf u\mathbf v^T=\begin{bmatrix}-35&amp;-5&amp;30\49&amp;7&amp;-42\56&amp;8&amp;-48\end{bmatrix}}.
+$$
+单查 <span class="arithmatex">\((1,2)\)</span> 项就是 <span class="arithmatex">\(u_1v_2=-5\)</span>。若把左右两个向量调换，则同位置变成 <span class="arithmatex">\(v_1u_2=49\)</span>，所得矩阵是原外积的转置。</p>
+<h3 id="42">4.2 逆矩阵的定义、公式与方程<a class="headerlink" href="#42" title="Permanent link">¶</a></h3>
+<p>方阵 <span class="arithmatex">\(A\)</span> <strong>可逆（invertible, nonsingular）</strong>指存在同阶矩阵 <span class="arithmatex">\(A^{-1}\)</span> 满足 <span class="arithmatex">\(A^{-1}A=AA^{-1}=I\)</span>。若 <span class="arithmatex">\(B,C\)</span> 都是逆，则 <span class="arithmatex">\(B=B(AC)=(BA)C=C\)</span>，所以逆矩阵唯一。没有逆的方阵称为<strong>奇异矩阵（singular matrix）</strong>。</p>
+<div class="arithmatex">\[
+A=\begin{bmatrix}a&amp;b\\c&amp;d\end{bmatrix},\quad ad-bc\ne0
+\quad\Longrightarrow\quad
+A^{-1}=\frac{1}{ad-bc}\begin{bmatrix}d&amp;-b\\-c&amp;a\end{bmatrix}.
+\]</div>
+<p>两个主对角元交换，两个副对角元变号，再乘 <span class="arithmatex">\(\frac{1}{ad-bc}\)</span>。把候选矩阵乘回 <span class="arithmatex">\(A\)</span> 时，两个非对角元相消，两个对角元都变成 <span class="arithmatex">\(ad-bc\)</span>，得到公式。若 <span class="arithmatex">\(ad-bc=0\)</span>，这个二阶矩阵奇异。</p>
+<table>
+<thead>
+<tr>
+<th>形式</th>
+<th>在相应因子可逆时的解法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(A\mathbf x=\mathbf b\)</span></td>
+<td>左乘 <span class="arithmatex">\(A^{-1}\)</span> 得 <span class="arithmatex">\(\mathbf x=A^{-1}\mathbf b\)</span>，解唯一</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(AX=B\)</span> 或 <span class="arithmatex">\(XA=B\)</span></td>
+<td>分别左乘、右乘，得到 <span class="arithmatex">\(X=A^{-1}B\)</span> 或 <span class="arithmatex">\(X=BA^{-1}\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(AXB=C\)</span></td>
+<td>先左乘 <span class="arithmatex">\(A^{-1}\)</span>，再右乘 <span class="arithmatex">\(B^{-1}\)</span>，得 <span class="arithmatex">\(X=A^{-1}CB^{-1}\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(AB=AC\)</span> 或 <span class="arithmatex">\(BA=CA\)</span></td>
+<td>分别从含 <span class="arithmatex">\(A\)</span> 的那一侧乘 <span class="arithmatex">\(A^{-1}\)</span>，得 <span class="arithmatex">\(B=C\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>逆的运算律。</strong> <span class="arithmatex">\((A^{-1})^{-1}=A\)</span>，<span class="arithmatex">\((A^T)^{-1}=(A^{-1})^T\)</span>，<span class="arithmatex">\((cA)^{-1}=\frac{1}{c} A^{-1}\)</span>（<span class="arithmatex">\(c\ne0\)</span>），<span class="arithmatex">\((AB)^{-1}=B^{-1}A^{-1}\)</span>。最后一个式子通过 <span class="arithmatex">\((AB)(B^{-1}A^{-1})=A(BB^{-1})A^{-1}=I\)</span> 检验。乘积有多个因子时全部逆序，如 <span class="arithmatex">\((ABC)^{-1}=C^{-1}B^{-1}A^{-1}\)</span>。</p>
+<h3 id="43">4.3 初等矩阵与增广求逆<a class="headerlink" href="#43" title="Permanent link">¶</a></h3>
+<p><strong>初等矩阵（elementary matrix）</strong> <span class="arithmatex">\(E\)</span> 是对 <span class="arithmatex">\(I_m\)</span> 做一次初等行变换得到的矩阵。左乘 <span class="arithmatex">\(EA\)</span> 对 <span class="arithmatex">\(A\)</span> 实施对应行变换。每种变换都可逆，<span class="arithmatex">\(E^{-1}\)</span> 对应逆操作：再换一次、乘 <span class="arithmatex">\(\frac{1}{c}\)</span> 或加回相反倍数。右乘同阶初等矩阵作用于列，若用这种写法应按乘积列检查哪一列实际变化。</p>
+<p>先做 <span class="arithmatex">\(E_1\)</span> 再做 <span class="arithmatex">\(E_2\)</span>，依次做到 <span class="arithmatex">\(E_k\)</span>，得到的是 <span class="arithmatex">\(E_k\cdots E_2E_1 A\)</span>。若结果是 <span class="arithmatex">\(I_n\)</span>，那么</p>
+<div class="arithmatex">\[
+A^{-1}=E_k\cdots E_2E_1,\qquad A=E_1^{-1}E_2^{-1}\cdots E_k^{-1}.
+\]</div>
+<p>于是从 <span class="arithmatex">\([A\mid I_n]\)</span> 开始，对左右两块同时做行变换。左边化成 <span class="arithmatex">\(I_n\)</span> 时，右边就经历了乘上 <span class="arithmatex">\(A^{-1}\)</span> 的全过程，得到 <span class="arithmatex">\([I_n\mid A^{-1}]\)</span>。若左块缺主元，<span class="arithmatex">\(A\)</span> 没有逆。也可以把右块的第 <span class="arithmatex">\(j\)</span> 列理解为方程 <span class="arithmatex">\(A\mathbf x=\mathbf e_j\)</span> 的解。</p>
+<h3 id="44-invertible-matrix-theorem-imt">4.4 可逆矩阵定理（Invertible Matrix Theorem, IMT）<a class="headerlink" href="#44-invertible-matrix-theorem-imt" title="Permanent link">¶</a></h3>
+<p>对 <strong><span class="arithmatex">\(n\times n\)</span> 方阵</strong> <span class="arithmatex">\(A\)</span>，以下各组条件全部等价。给出任意一条，可以用它推出任意另一条。</p>
+<table>
+<thead>
+<tr>
+<th>观察角度</th>
+<th>等价条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>消元与行等价</td>
+<td><span class="arithmatex">\(A\)</span> 行等价于 <span class="arithmatex">\(I_n\)</span>，有 <span class="arithmatex">\(n\)</span> 个主元，<span class="arithmatex">\(\operatorname{rank}A=n\)</span>，可写成初等矩阵的乘积</td>
+</tr>
+<tr>
+<td>解的唯一性</td>
+<td><span class="arithmatex">\(A\mathbf x=\mathbf0\)</span> 只有平凡解，<span class="arithmatex">\(\operatorname{Nul}A=\{\mathbf0\}\)</span>，<span class="arithmatex">\(\dim\operatorname{Nul}A=0\)</span></td>
+</tr>
+<tr>
+<td>解的存在性</td>
+<td>对任意 <span class="arithmatex">\(\mathbf b\in\mathbb R^n\)</span>，<span class="arithmatex">\(A\mathbf x=\mathbf b\)</span> 有解，因而有唯一解</td>
+</tr>
+<tr>
+<td>列向量与空间</td>
+<td>各列线性无关，各列张成 <span class="arithmatex">\(\mathbb R^n\)</span>，各列构成 <span class="arithmatex">\(\mathbb R^n\)</span> 的基，<span class="arithmatex">\(\dim\operatorname{Col}A=n\)</span></td>
+</tr>
+<tr>
+<td>线性变换</td>
+<td><span class="arithmatex">\(\mathbf x\mapsto A\mathbf x\)</span> 单射、满射或双射</td>
+</tr>
+<tr>
+<td>矩阵等式</td>
+<td>存在左逆 <span class="arithmatex">\(C\)</span> 使 <span class="arithmatex">\(CA=I_n\)</span>，或存在右逆 <span class="arithmatex">\(D\)</span> 使 <span class="arithmatex">\(AD=I_n\)</span>，或 <span class="arithmatex">\(A^T\)</span> 可逆</td>
+</tr>
+<tr>
+<td>行列式与特征值</td>
+<td><span class="arithmatex">\(\det A\ne0\)</span>，<span class="arithmatex">\(0\)</span> 不是 <span class="arithmatex">\(A\)</span> 的特征值</td>
+</tr>
+</tbody>
+</table>
+<p>方阵的行数等于列数，因而满行主元和满列主元在这里指同一件事。若 <span class="arithmatex">\(CA=I\)</span>，则 <span class="arithmatex">\(A\mathbf x=0\)</span> 蕴含 <span class="arithmatex">\(CA\mathbf x=\mathbf x=0\)</span>，所以 <span class="arithmatex">\(A\)</span> 可逆。若 <span class="arithmatex">\(AD=I\)</span>，则每个 <span class="arithmatex">\(\mathbf b\)</span> 都可取 <span class="arithmatex">\(\mathbf x=D\mathbf b\)</span>，也推出方阵 <span class="arithmatex">\(A\)</span> 可逆。对于矩形矩阵，左逆保证单射，右逆保证满射，两条可单独成立。</p>
+<p>同阶方阵的乘积 <span class="arithmatex">\(AB\)</span> 可逆当且仅当 <span class="arithmatex">\(A,B\)</span> 都可逆。若 <span class="arithmatex">\(AB\)</span> 可逆，从 <span class="arithmatex">\(A[B(AB)^{-1}]=I\)</span> 得 <span class="arithmatex">\(A\)</span> 有右逆，从 <span class="arithmatex">\([(AB)^{-1}A]B=I\)</span> 得 <span class="arithmatex">\(B\)</span> 有左逆。线性变换 <span class="arithmatex">\(T:\mathbb R^n\to\mathbb R^n\)</span> 可逆当且仅当标准矩阵 <span class="arithmatex">\(A\)</span> 可逆，其<strong>逆变换（inverse transformation）</strong>为 <span class="arithmatex">\(T^{-1}(\mathbf y)=A^{-1}\mathbf y\)</span>。</p>
+<h3 id="4assignment-722-q3">例 4｜用一次增广消元同时解出三列逆矩阵（Assignment 7，§2.2 Q3）<a class="headerlink" href="#4assignment-722-q3" title="Permanent link">¶</a></h3>
+<p>取 <span class="arithmatex">\(B=\begin{bmatrix}1&amp;-1&amp;2\\0&amp;1&amp;3\\0&amp;0&amp;1\end{bmatrix}\)</span>。</p>
+<ol>
+<li><strong>Clear column 3 above its pivot.</strong> Apply <span class="arithmatex">\(R_2\leftarrow R_2-3R_3\)</span> and <span class="arithmatex">\(R_1\leftarrow R_1-2R_3\)</span> to both blocks.</li>
+<li><strong>Clear the <span class="arithmatex">\(-1\)</span> above the second pivot.</strong> Apply <span class="arithmatex">\(R_1\leftarrow R_1+R_2\)</span>, using the updated second row.</li>
+</ol>
+<div class="arithmatex">\[
+[B\mid I_3]\longrightarrow
+\left[\begin{array}{ccc|ccc}
+1&amp;-1&amp;0&amp;1&amp;0&amp;-2\\
+0&amp;1&amp;0&amp;0&amp;1&amp;-3\\
+0&amp;0&amp;1&amp;0&amp;0&amp;1
+\end{array}\right]
+\longrightarrow
+\left[\begin{array}{ccc|ccc}
+1&amp;0&amp;0&amp;1&amp;1&amp;-5\\
+0&amp;1&amp;0&amp;0&amp;1&amp;-3\\
+0&amp;0&amp;1&amp;0&amp;0&amp;1
+\end{array}\right].
+\]</div>
+<p><strong>答案</strong>　<span class="arithmatex">\(\boxed{B^{-1}=\begin{bmatrix}1&amp;1&amp;-5\\0&amp;1&amp;-3\\0&amp;0&amp;1\end{bmatrix}}\)</span>。</p>
+<p><strong>中文解析。</strong> 左块已经是上三角而且对角元都是 <span class="arithmatex">\(1\)</span>，只要从最后一列往回清主元上方。最后得到的 <span class="arithmatex">\(-5\)</span> 来自原第一行右块第三项 <span class="arithmatex">\(-2\)</span> 加上<strong>更新后的</strong>第二行右块第三项 <span class="arithmatex">\(-3\)</span>。用第一行乘候选逆矩阵的第三列，<span class="arithmatex">\(-5+3+2=0\)</span>，可核对这个容易错的元素。</p>
+<p><a id="spaces"></a></p>
+<h2 id="5_1">5. 子空间、基、坐标、维数与秩<a class="headerlink" href="#5_1" title="Permanent link">¶</a></h2>
+<h3 id="51">5.1 判子空间的三条与两种表示<a class="headerlink" href="#51" title="Permanent link">¶</a></h3>
+<p>集合 <span class="arithmatex">\(H\subseteq\mathbb R^n\)</span> 是<strong>子空间（subspace）</strong>，须满足 <span class="arithmatex">\(\mathbf0\in H\)</span>，对加法封闭（closed under addition），对数乘封闭（closed under scalar multiplication）。后两条可合写为 <span class="arithmatex">\(\mathbf u,\mathbf v\in H,\ a,b\in\mathbb R\Rightarrow a\mathbf u+b\mathbf v\in H\)</span>。若已知集合非空，线性组合封闭也能用 <span class="arithmatex">\(a=b=0\)</span> 给出零向量。</p>
+<ul>
+<li><strong>齐次约束形式。</strong> 若 <span class="arithmatex">\(H=\{\mathbf x:M\mathbf x=\mathbf0\}\)</span>，对任意 <span class="arithmatex">\(\mathbf u,\mathbf v\in H\)</span>，<span class="arithmatex">\(M(a\mathbf u+b\mathbf v)=aM\mathbf u+bM\mathbf v=\mathbf0\)</span>，因此是子空间。若改成 <span class="arithmatex">\(M\mathbf x=\mathbf d\)</span> 且 <span class="arithmatex">\(\mathbf d\ne\mathbf0\)</span>，零向量不满足条件。</li>
+<li><strong>参数形式。</strong> 把自由参数逐个提出来，如 <span class="arithmatex">\((s+t,2t,s)^T=s(1,0,1)^T+t(1,2,0)^T\)</span>，得到张成空间。对向量做和或数乘，只会改变组合系数，所以任意张成空间都是子空间。若参数有限制，比如只允许 <span class="arithmatex">\(t\ge0\)</span>，检验乘 <span class="arithmatex">\(-1\)</span> 是否仍在集合中。</li>
+<li><strong>证伪。</strong> 找一条失败即可。例如 <span class="arithmatex">\(\{(x,y):y=x^2\}\)</span> 包含 <span class="arithmatex">\((0,0)\)</span> 和 <span class="arithmatex">\((1,1)\)</span>，但 <span class="arithmatex">\(2(1,1)=(2,2)\)</span> 不在集合中，数乘封闭失败。两个子空间的交集仍是子空间；并集一般不封闭，如两条不同的坐标轴的并集不含 <span class="arithmatex">\((1,1)^T\)</span>。</li>
+</ul>
+<h3 id="52">5.2 零空间、列空间与求基通式<a class="headerlink" href="#52" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>对象</th>
+<th>正式表达</th>
+<th>环境空间</th>
+<th>检验成员</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>零空间（null space, kernel）</td>
+<td><span class="arithmatex">\(\operatorname{Nul}A=\{\mathbf x:A\mathbf x=\mathbf0\}\)</span></td>
+<td><span class="arithmatex">\(\mathbb R^n\)</span></td>
+<td>直接算 <span class="arithmatex">\(A\mathbf x\)</span></td>
+</tr>
+<tr>
+<td>列空间（column space, range）</td>
+<td><span class="arithmatex">\(\operatorname{Col}A=\{A\mathbf x:\mathbf x\in\mathbb R^n\}=\operatorname{Span}\{\mathbf a_1,\ldots,\mathbf a_n\}\)</span></td>
+<td><span class="arithmatex">\(\mathbb R^m\)</span></td>
+<td>解 <span class="arithmatex">\(A\mathbf x=\mathbf b\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>基（basis）</strong>是一组线性无关、且张成整个 <span class="arithmatex">\(H\)</span> 的向量。标准基 <span class="arithmatex">\(\{\mathbf e_1,\ldots,\mathbf e_n\}\)</span> 是 <span class="arithmatex">\(\mathbb R^n\)</span> 的基。<strong>生成集定理（Spanning Set Theorem）</strong>允许删去任何可由其余向量组合出的向量，直到剩下的向量线性无关。它们仍能生成原空间，因此是基。零子空间的基是空集。</p>
+<ol>
+<li><strong>求列空间的基。</strong> 对 <span class="arithmatex">\(A\)</span> 消元，记下主元列下标 <span class="arithmatex">\(j_1,\ldots,j_r\)</span>，回到<strong>原矩阵</strong>取 <span class="arithmatex">\(\{\mathbf a_{j_1},\ldots,\mathbf a_{j_r}\}\)</span>。原因是行变换可写成 <span class="arithmatex">\(EA\)</span>，其中 <span class="arithmatex">\(E\)</span> 可逆，所以 <span class="arithmatex">\(A\mathbf c=0\Longleftrightarrow EA\mathbf c=0\)</span>。列间依赖保留，但每一列被 <span class="arithmatex">\(E\)</span> 送到新位置，整个列空间一般会改变。</li>
+<li><strong>求零空间的基。</strong> 化简并解 <span class="arithmatex">\(A\mathbf x=0\)</span>。每个自由变量依次取 <span class="arithmatex">\(1\)</span>，其余取 <span class="arithmatex">\(0\)</span>，读出一个方向向量。这些向量生成全部解，而且它们在自由变量对应分量处组成单位阵，因此线性无关。行变换保持同一个齐次解集，可以从化简后的方程直接读解。</li>
+<li><strong>求给定子空间的基。</strong> 参数式先拆出每个参数的系数，向量作列后按列空间求基。齐次约束式写成 <span class="arithmatex">\(A\mathbf x=0\)</span> 后按零空间求基。若题目给一组候选基，先确认所有向量属于该空间，再检验无关和张成。</li>
+</ol>
+<h3 id="53">5.3 唯一表示与坐标向量<a class="headerlink" href="#53" title="Permanent link">¶</a></h3>
+<p>设 <span class="arithmatex">\(\mathcal B=(\mathbf b_1,\ldots,\mathbf b_p)\)</span> 是 <span class="arithmatex">\(H\subseteq\mathbb R^m\)</span> 的有序基（ordered basis）。<strong>唯一表示定理（Unique Representation Theorem）</strong>说对每个 <span class="arithmatex">\(\mathbf x\in H\)</span>，存在唯一系数使 <span class="arithmatex">\(\mathbf x=\sum_i c_i\mathbf b_i\)</span>。存在性来自张成，唯一性来自两套表示相减后得到的齐次关系。顺序决定系数排列：</p>
+<div class="arithmatex">\[
+[\mathbf x]_{\mathcal B}=(c_1,\ldots,c_p)^T\in\mathbb R^p,\qquad
+\mathbf x=P_{\mathcal B}[\mathbf x]_{\mathcal B},\qquad
+P_{\mathcal B}=[\mathbf b_1\ \cdots\ \mathbf b_p].
+\]</div>
+<ul>
+<li>已知 <span class="arithmatex">\(\mathbf x\)</span> 求<strong>坐标向量（coordinate vector）</strong>，解 <span class="arithmatex">\(P_{\mathcal B}\mathbf c=\mathbf x\)</span>。若 <span class="arithmatex">\(H=\mathbb R^m\)</span>，<span class="arithmatex">\(P_{\mathcal B}\)</span> 为方阵且可逆，也可用 <span class="arithmatex">\([\mathbf x]_{\mathcal B}=P_{\mathcal B}^{-1}\mathbf x\)</span>。若 <span class="arithmatex">\(p&lt;m\)</span>，继续用方程求系数。</li>
+<li>已知坐标求 <span class="arithmatex">\(\mathbf x\)</span>，按 <span class="arithmatex">\(P_{\mathcal B}\mathbf c\)</span> 写成基向量的线性组合。换基时同一个几何向量仍是 <span class="arithmatex">\(\mathbf x\)</span>。若两组基都是 <span class="arithmatex">\(\mathbb R^m\)</span> 的基，则 <span class="arithmatex">\([\mathbf x]_{\mathcal C}=P_{\mathcal C}^{-1}P_{\mathcal B}[\mathbf x]_{\mathcal B}\)</span>。</li>
+<li><strong>坐标映射（coordinate map）</strong> <span class="arithmatex">\(H\to\mathbb R^p\)</span>，<span class="arithmatex">\(\mathbf x\mapsto[\mathbf x]_{\mathcal B}\)</span>，是线性双射。系数按线性组合相加或数乘，故线性；相同坐标展开出相同向量，故单射；任意 <span class="arithmatex">\(p\)</span> 个坐标都能生成 <span class="arithmatex">\(H\)</span> 内一个向量，故满射。这给出同构（isomorphism）<span class="arithmatex">\(H\cong\mathbb R^p\)</span>。</li>
+</ul>
+<h3 id="54">5.4 维数、基定理与秩–零化度<a class="headerlink" href="#54" title="Permanent link">¶</a></h3>
+<p><strong>维数（dimension）</strong>是任一组基的向量个数。同一空间的所有基等长。若 <span class="arithmatex">\(\dim H=p\)</span>，超过 <span class="arithmatex">\(p\)</span> 个向量必相关，少于 <span class="arithmatex">\(p\)</span> 个向量不能张成 <span class="arithmatex">\(H\)</span>。可以取 <span class="arithmatex">\(H\)</span> 的一组基，把这两条转成 <span class="arithmatex">\(\mathbb R^p\)</span> 里关于主元数的判断。<strong>基定理（Basis Theorem）</strong>说 <span class="arithmatex">\(H\)</span> 中恰有 <span class="arithmatex">\(p\)</span> 个向量时，证无关或者证张成，任意一条就足以证明它们构成 <span class="arithmatex">\(H\)</span> 的基。<span class="arithmatex">\(\dim\{\mathbf0\}=0\)</span>，<span class="arithmatex">\(\dim\mathbb R^n=n\)</span>。<span class="arithmatex">\(\mathbb R^n\)</span> 中一条过原点的直线是一维，过原点的平面是二维。</p>
+<div class="arithmatex">\[
+\underbrace{\operatorname{rank}A}_{\dim\operatorname{Col}A\;=\;\text{主元数}}
++
+\underbrace{\operatorname{nullity}A}_{\dim\operatorname{Nul}A\;=\;\text{自由变量数}}
+=n,\qquad
+0\le\operatorname{rank}A\le\min(m,n).
+\]</div>
+<p><strong>秩–零化度定理（Rank–Nullity Theorem）</strong>把 <span class="arithmatex">\(n\)</span> 个变量分成基本和自由两类。秩（rank）也等于像的维数，零化度（nullity）等于核的维数。给定大小和其中一个量，先用列数算另一个，再用秩上界检查可行性。满行秩（full row rank）即 <span class="arithmatex">\(r=m\)</span>，对应满射；满列秩（full column rank）即 <span class="arithmatex">\(r=n\)</span>，对应单射。</p>
+<ul>
+<li><span class="arithmatex">\(\operatorname{rank}(cA)=\operatorname{rank}A\)</span>（<span class="arithmatex">\(c\ne0\)</span>），<span class="arithmatex">\(\operatorname{rank}(A^T)=\operatorname{rank}A\)</span>，可逆 <span class="arithmatex">\(A\)</span> 与 <span class="arithmatex">\(A^{-1}\)</span> 同为满秩。左乘可逆矩阵对列空间作双射，右乘可逆矩阵保持原列的张成空间，因此两种乘法都保秩。</li>
+<li><span class="arithmatex">\(\operatorname{rank}(AB)\le\min\{\operatorname{rank}A,\operatorname{rank}B\}\)</span>。<span class="arithmatex">\(AB\)</span> 的列来自 <span class="arithmatex">\(A\)</span> 的列空间，且 <span class="arithmatex">\(AB\)</span> 的像是把 <span class="arithmatex">\(\operatorname{Col}B\)</span> 经 <span class="arithmatex">\(A\)</span> 映出的空间，其维数最多为 <span class="arithmatex">\(\dim\operatorname{Col}B\)</span>。</li>
+<li>同尺寸时 <span class="arithmatex">\(\operatorname{rank}(A+B)\le\operatorname{rank}A+\operatorname{rank}B\)</span>，等号要另证。取 <span class="arithmatex">\(A=\operatorname{diag}(1,0)\)</span>，秩为 <span class="arithmatex">\(1\)</span>。它与 <span class="arithmatex">\(-A\)</span> 相加的秩为 <span class="arithmatex">\(0\)</span>，与 <span class="arithmatex">\(\operatorname{diag}(0,1)\)</span> 相加的秩为 <span class="arithmatex">\(2\)</span>，两个加数的秩在两种情况下都为 <span class="arithmatex">\(1\)</span>。</li>
+</ul>
+<h3 id="5assignment-828-q4">例 5｜同一矩阵的两组基（Assignment 8，§2.8 Q4）<a class="headerlink" href="#5assignment-828-q4" title="Permanent link">¶</a></h3>
+<div class="arithmatex">\[
+A=\begin{bmatrix}1&amp;2&amp;3&amp;2\\2&amp;5&amp;7&amp;4\\1&amp;3&amp;4&amp;2\end{bmatrix}
+\sim
+\begin{bmatrix}1&amp;2&amp;3&amp;2\\0&amp;1&amp;1&amp;0\\0&amp;0&amp;0&amp;0\end{bmatrix}
+\xrightarrow{R_1\gets R_1-2R_2}
+\begin{bmatrix}1&amp;0&amp;1&amp;2\\0&amp;1&amp;1&amp;0\\0&amp;0&amp;0&amp;0\end{bmatrix}.
+\]</div>
+<ol>
+<li><strong>Find a basis for the column space.</strong> The pivots are in columns 1 and 2. Select those columns from the original <span class="arithmatex">\(A\)</span>.</li>
+<li><strong>Find a basis for the null space.</strong> From the last matrix, <span class="arithmatex">\(x_1=-x_3-2x_4\)</span> and <span class="arithmatex">\(x_2=-x_3\)</span>. Substitute <span class="arithmatex">\((x_3,x_4)=(1,0)\)</span> and <span class="arithmatex">\((0,1)\)</span> to obtain the two basis vectors.</li>
+</ol>
+<p><strong>答案</strong></p>
+<div class="arithmatex">\[
+\boxed{\mathcal B_{\operatorname{Col}A}=\{(1,2,1)^T,(2,5,3)^T\}},\qquad
+\boxed{\mathcal B_{\operatorname{Nul}A}=\{(-1,-1,1,0)^T,(-2,0,0,1)^T\}}.
+\]</div>
+<p><strong>中文解析。</strong> 原矩阵确实有 <span class="arithmatex">\(\mathbf a_3=\mathbf a_1+\mathbf a_2\)</span>、<span class="arithmatex">\(\mathbf a_4=2\mathbf a_1\)</span>，前两列已足以张成全部列。零空间基的后两个分量分别为 <span class="arithmatex">\((1,0)\)</span> 和 <span class="arithmatex">\((0,1)\)</span>，所以可以独立调节两个自由变量。列空间基的向量有三个分量，零空间基的向量有四个分量。<span class="arithmatex">\(\operatorname{rank}A+\operatorname{nullity}A=2+2=4\)</span>。</p>
+<h3 id="6-29">例 6｜从向量求坐标，再还原（课堂 §2.9 练习）<a class="headerlink" href="#6-29" title="Permanent link">¶</a></h3>
+<p>设 <span class="arithmatex">\(\mathcal B=((2,1)^T,(-1,1)^T)\)</span>，<span class="arithmatex">\(\mathbf x=(4,5)^T\)</span>。</p>
+<p><strong>Solve for the coefficients.</strong> <span class="arithmatex">\(2c_1-c_2=4\)</span> and <span class="arithmatex">\(c_1+c_2=5\)</span>. Adding the equations gives <span class="arithmatex">\(3c_1=9\)</span>, so <span class="arithmatex">\(c_1=3\)</span> and <span class="arithmatex">\(c_2=2\)</span>.</p>
+<p><strong>答案</strong>　<span class="arithmatex">\(\boxed{[\mathbf x]_{\mathcal B}=(3,2)^T}\)</span>。</p>
+<p><strong>中文解析。</strong> <span class="arithmatex">\(3\)</span> 和 <span class="arithmatex">\(2\)</span> 分别指第一、第二个基向量的权重。把系数放回去得 <span class="arithmatex">\(3(2,1)^T+2(-1,1)^T=(6-2,3+2)^T=(4,5)^T\)</span>。若把基向量的顺序对调，坐标向量就写成 <span class="arithmatex">\((2,3)^T\)</span>。</p>
+<p><a id="determinants"></a></p>
+<h2 id="6_1">6. 行列式、行变换与面积<a class="headerlink" href="#6_1" title="Permanent link">¶</a></h2>
+<h3 id="61">6.1 余子式、代数余子式与展开<a class="headerlink" href="#61" title="Permanent link">¶</a></h3>
+<p><strong>行列式（determinant）</strong>给每个方阵一个标量。<span class="arithmatex">\(1\times1\)</span> 时 <span class="arithmatex">\(\det[a]=a\)</span>，<span class="arithmatex">\(2\times2\)</span> 时 <span class="arithmatex">\(\det\begin{bmatrix}a&amp;b\\c&amp;d\end{bmatrix}=ad-bc\)</span>。对一般 <span class="arithmatex">\(n\)</span> 阶矩阵，删去第 <span class="arithmatex">\(i\)</span> 行和第 <span class="arithmatex">\(j\)</span> 列得到子矩阵 <span class="arithmatex">\(A_{ij}\)</span>，其行列式 <span class="arithmatex">\(M_{ij}=\det A_{ij}\)</span> 是<strong>余子式（minor）</strong>。再乘位置符号，得到<strong>代数余子式（cofactor）</strong> <span class="arithmatex">\(C_{ij}=(-1)^{i+j}M_{ij}\)</span>。</p>
+<div class="arithmatex">\[
+\det A=\sum_{j=1}^n a_{ij}C_{ij}\quad\text{（沿第 }i\text{ 行）},\qquad
+\det A=\sum_{i=1}^n a_{ij}C_{ij}\quad\text{（沿第 }j\text{ 列）}.
+\]</div>
+<p>第一行的式子可用于递归定义，高阶通过一次次<strong>代数余子式展开（cofactor expansion）</strong>降到低阶。三阶沿第一行就是</p>
+<div class="arithmatex">\[
+\begin{vmatrix}a&amp;b&amp;c\\d&amp;e&amp;f\\g&amp;h&amp;i\end{vmatrix}
+=a(ei-fh)-b(di-fg)+c(dh-eg).
+\]</div>
+<p>位置符号从左上角 <span class="arithmatex">\(+\)</span> 开始，同行同列交替。每一项分开看原元素、位置符号与低阶行列式的值。选定零最多的那一行或列，零元对应整项为零。降阶后用<strong>当前子矩阵</strong>重新编号。上三角矩阵（upper triangular）沿第一列展开，下三角矩阵（lower triangular）沿第一行展开，都只剩一个可能非零的项；重复后得 <span class="arithmatex">\(\det A=\prod_i a_{ii}\)</span>。对角矩阵也适用，所以 <span class="arithmatex">\(\det I_n=1\)</span>。</p>
+<h3 id="62">6.2 从消元跟踪行列式<a class="headerlink" href="#62" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>对当前矩阵的操作</th>
+<th>变换后行列式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(R_i\leftarrow R_i+cR_j\)</span>，<span class="arithmatex">\(i\ne j\)</span></td>
+<td>保持原值</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(R_i\leftrightarrow R_j\)</span></td>
+<td>原值乘 <span class="arithmatex">\(-1\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(R_i\leftarrow cR_i\)</span></td>
+<td>原值乘 <span class="arithmatex">\(c\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>求值时可以先消成三角，再把每次变换的影响写成一行。若经过 <span class="arithmatex">\(s\)</span> 次换行和若干非零行倍乘，倍乘因子的乘积为 <span class="arithmatex">\(C\)</span>，最后的三角矩阵为 <span class="arithmatex">\(U\)</span>，则</p>
+<div class="arithmatex">\[
+\det U=(-1)^sC\det A,\qquad
+\det A=\frac{(-1)^s}{C}\prod_i u_{ii}.
+\]</div>
+<p>便于还原的写法是只用换行和行替换，尽量保留主元的数值。若用 <span class="arithmatex">\(R_i\leftarrow cR_i+dR_j\)</span>，它合并了一次倍乘和一次替换，行列式带出 <span class="arithmatex">\(c\)</span>。三条规则对列也成立，因为转置（transpose）满足 <span class="arithmatex">\(\det(A^T)=\det A\)</span>。</p>
+<p><strong>为什么行加法保值？</strong> 固定其余行时，行列式对这一行线性（linear in a single row），把替换式拆开。一项是原行列式，另一项有两行相同，所以为零。两行相同的行列式为零，因为交换这两行后矩阵一样，行列式却变号。零行、成比例的行或线性相关的行列均给出行列式零。以消元看，三角形的对角积非零当且仅当方阵有满主元。因此</p>
+<div class="arithmatex">\[
+\det A\ne0\iff A\text{ 可逆}\iff\operatorname{rank}A=n.
+\]</div>
+<h3 id="63">6.3 乘积、逆、数乘与几何意义<a class="headerlink" href="#63" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>公式</th>
+<th>使用条件或推导</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(\det(AB)=\det A\det B\)</span></td>
+<td><span class="arithmatex">\(A,B\)</span> 为同阶方阵。<span class="arithmatex">\(\det(BA)\)</span> 相同，即使 <span class="arithmatex">\(AB\)</span>、<span class="arithmatex">\(BA\)</span> 本身不同</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\det(A^k)=(\det A)^k\)</span></td>
+<td>由乘积公式反复使用，负整数幂要求可逆</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\det(A^{-1})=\frac{1}{\det A}\)</span></td>
+<td><span class="arithmatex">\(A\)</span> 可逆。因为 <span class="arithmatex">\(\det(AA^{-1})=\det I=1\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\det(cA)=c^n\det A\)</span></td>
+<td>整个 <span class="arithmatex">\(n\times n\)</span> 矩阵乘 <span class="arithmatex">\(c\)</span>，每一行各带出一个 <span class="arithmatex">\(c\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\det(A^TA)=(\det A)^2\ge0\)</span></td>
+<td><span class="arithmatex">\(A\)</span> 为方阵，先拆乘积再用转置公式</td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(\det(P^{-1}AP)=\det A\)</span></td>
+<td><span class="arithmatex">\(P\)</span> 可逆，中间 <span class="arithmatex">\(\det A\)</span> 两侧的因子相乘为 <span class="arithmatex">\(1\)</span></td>
+</tr>
+</tbody>
+</table>
+<p>对单独一行的线性性质可以写为 <span class="arithmatex">\(\det(\ldots,a\mathbf u+b\mathbf v,\ldots)=a\det(\ldots,\mathbf u,\ldots)+b\det(\ldots,\mathbf v,\ldots)\)</span>，其他行都固定。整个矩阵相加通常改变多行，例如 <span class="arithmatex">\(A=B=I_2\)</span> 时 <span class="arithmatex">\(\det(A+B)=4\)</span>，<span class="arithmatex">\(\det A+\det B=2\)</span>。判断可逆性只比较行列式与零，负的行列式也给满秩。</p>
+<p><strong>有向面积（signed area）。</strong> 对两条二维边向量 <span class="arithmatex">\(\mathbf u=(u_1,u_2)^T,\mathbf v=(v_1,v_2)^T\)</span>，平行四边形面积是 <span class="arithmatex">\(\left|\det[\mathbf u\ \mathbf v]\right|=|u_1v_2-u_2v_1|\)</span>。若题目给四个顶点，先从同一顶点减出两条相邻边，再作列。交换邻边会变号，但面积不变。令 <span class="arithmatex">\(\mathbf v\)</span> 加上 <span class="arithmatex">\(c\mathbf u\)</span>，相当于沿底边方向平移对边，垂直高度不变，行列式的列加法也得到同样的结果。三角形面积是同底同高的平行四边形面积的一半。</p>
+<p><strong>Assignment 10 面积题。</strong> 取 <span class="arithmatex">\(\mathbf u=(3,0)^T,\ \mathbf v=(1,2)^T\)</span>，水平底边长 <span class="arithmatex">\(3\)</span>，竖直高度为 <span class="arithmatex">\(2\)</span>，面积 <span class="arithmatex">\(\boxed{6}\)</span>，也等于 <span class="arithmatex">\(\left|\begin{vmatrix}3&amp;1\\0&amp;2\end{vmatrix}\right|\)</span>。将 <span class="arithmatex">\(\mathbf v\)</span> 换成 <span class="arithmatex">\((x,2)^T\)</span>，上边两个顶点一起水平移动，底和高都保持原值。计算时 <span class="arithmatex">\(\left|\begin{vmatrix}3&amp;x\\0&amp;2\end{vmatrix}\right|=6\)</span>，这个 <span class="arithmatex">\(x\)</span> 在乘积里与零相乘。</p>
+<div class="highlight"><pre><span></span><code>纵坐标 2         (1,2) ●──────────● (4,2)
+                       ╱    ↑     ╱
+                      ╱     │ 2  ╱
+纵坐标 0     (0,0) ●──────────● (3,0)
+</code></pre></div>
+<h3 id="7assignment-10-q1">例 7｜换一次行，造出零，再展开（Assignment 10 Q1）<a class="headerlink" href="#7assignment-10-q1" title="Permanent link">¶</a></h3>
+<div class="arithmatex">\[
+A=\begin{bmatrix}2&amp;1&amp;3&amp;4\\3&amp;2&amp;1&amp;4\\1&amp;3&amp;4&amp;2\\4&amp;1&amp;2&amp;3\end{bmatrix}.
+\]</div>
+<ol>
+<li><strong>Bring the <span class="arithmatex">\(1\)</span> to the first pivot.</strong> Interchange <span class="arithmatex">\(R_1\)</span> and <span class="arithmatex">\(R_3\)</span>. This changes the sign of the determinant.</li>
+<li><strong>Clear the first column below the pivot.</strong> Apply <span class="arithmatex">\(R_2\gets R_2-3R_1\)</span>, <span class="arithmatex">\(R_3\gets R_3-2R_1\)</span>, and <span class="arithmatex">\(R_4\gets R_4-4R_1\)</span>. These operations preserve the determinant.</li>
+<li><strong>Expand along column 1, then along row 2 of the resulting minor.</strong></li>
+</ol>
+<div class="arithmatex">\[
+\begin{aligned}
+\det A
+&amp;=-\begin{vmatrix}
+1&amp;3&amp;4&amp;2\\0&amp;-7&amp;-11&amp;-2\\0&amp;-5&amp;-5&amp;0\\0&amp;-11&amp;-14&amp;-5
+\end{vmatrix}
+=-\begin{vmatrix}-7&amp;-11&amp;-2\\-5&amp;-5&amp;0\\-11&amp;-14&amp;-5\end{vmatrix}\\
+&amp;=-\left(
+5\begin{vmatrix}-11&amp;-2\\-14&amp;-5\end{vmatrix}
+-5\begin{vmatrix}-7&amp;-2\\-11&amp;-5\end{vmatrix}
+\right)
+=-\big(5(55-28)-5(35-22)\big)=\boxed{-70}.
+\end{aligned}
+\]</div>
+<p><strong>中文解析。</strong> 最外面的负号由四阶矩阵的那次换行产生，第二步的三个行替换都没有引入新系数。三阶展开里的 <span class="arithmatex">\(+5\)</span> 来自第二行第一列，元素 <span class="arithmatex">\(-5\)</span> 与位置符号 <span class="arithmatex">\((-1)^{2+1}=-1\)</span> 相乘。紧接着的 <span class="arithmatex">\(-5\)</span> 位于第二行第二列，位置符号是正，保留原元素的负号。</p>
+<h3 id="8assignment-10-q3">例 8｜已知原行列式，计算重排与混合行（Assignment 10 Q3）<a class="headerlink" href="#8assignment-10-q3" title="Permanent link">¶</a></h3>
+<p>已知以 <span class="arithmatex">\(R_1,R_2,R_3\)</span> 为行的矩阵的行列式为 <span class="arithmatex">\(5\)</span>。目标行顺序为 <span class="arithmatex">\(R_1,R_3,3R_2+R_1\)</span>。</p>
+<p><strong>Undo the replacement, then factor out the scale.</strong> Subtract the first row from the third. Factor <span class="arithmatex">\(3\)</span> out of the third row. The remaining row order is <span class="arithmatex">\(R_1,R_3,R_2\)</span>, which contributes one sign change.</p>
+<p><strong>答案</strong>　<span class="arithmatex">\(\boxed{-3\cdot5=-15}\)</span>。</p>
+<p><strong>中文解析。</strong> 目标的第一行恰好就是最后一行多出来的那一项，可以先用一次不改变行列式的替换把它减掉。再看行号，原顺序要交换一次才变成现在的顺序，故 <span class="arithmatex">\(3\)</span> 前面还要带负号。</p>
+<p><a id="eigenvalues"></a></p>
+<h2 id="7_1">7. 特征值、特征空间、重数与相似<a class="headerlink" href="#7_1" title="Permanent link">¶</a></h2>
+<h3 id="71">7.1 从方向不变到齐次方程<a class="headerlink" href="#71" title="Permanent link">¶</a></h3>
+<p>对 <span class="arithmatex">\(n\times n\)</span> 方阵，若 <span class="arithmatex">\(A\mathbf v=\lambda\mathbf v\)</span> 且 <span class="arithmatex">\(\mathbf v\ne\mathbf0\)</span>，<span class="arithmatex">\(\mathbf v\)</span> 是<strong>特征向量（eigenvector）</strong>，<span class="arithmatex">\(\lambda\)</span> 是对应的<strong>特征值（eigenvalue）</strong>。沿这条方向，<span class="arithmatex">\(A\)</span> 的作用等于乘 <span class="arithmatex">\(\lambda\)</span>。<span class="arithmatex">\(\lambda&lt;0\)</span> 时反向，<span class="arithmatex">\(\lambda=0\)</span> 时非零向量被送到零。验证候选向量时，先排除 <span class="arithmatex">\(\mathbf0\)</span>，再计算 <span class="arithmatex">\(A\mathbf v\)</span>，检查每个分量是否符合<strong>同一个</strong>倍数。若 <span class="arithmatex">\(\mathbf v\)</span> 某分量为零，<span class="arithmatex">\(A\mathbf v\)</span> 对应分量也必须为零。</p>
+<div class="arithmatex">\[
+A\mathbf v=\lambda\mathbf v
+\iff (A-\lambda I)\mathbf v=\mathbf0,\qquad
+E_\lambda=\operatorname{Nul}(A-\lambda I).
+\]</div>
+<p><span class="arithmatex">\(\lambda I\)</span> 只从对角元减去 <span class="arithmatex">\(\lambda\)</span>。<strong>特征空间（eigenspace）</strong> <span class="arithmatex">\(E_\lambda\)</span> 是子空间，包含 <span class="arithmatex">\(\mathbf0\)</span>，其中非零向量才是对应的特征向量。<span class="arithmatex">\(A\)</span> 把 <span class="arithmatex">\(E_\lambda\)</span> 映入自身，因为对其每个 <span class="arithmatex">\(\mathbf v\)</span>，<span class="arithmatex">\(A\mathbf v=\lambda\mathbf v\)</span> 仍在同一个子空间。若 <span class="arithmatex">\(\lambda\ne0\)</span>，任取 <span class="arithmatex">\(\mathbf w\in E_\lambda\)</span>，它是 <span class="arithmatex">\(A(\frac{1}{\lambda}\mathbf w)\)</span>，故 <span class="arithmatex">\(A\)</span> 把 <span class="arithmatex">\(E_\lambda\)</span> 映到整个 <span class="arithmatex">\(E_\lambda\)</span>。<span class="arithmatex">\(E_0=\operatorname{Nul}A\)</span>，故 <span class="arithmatex">\(0\)</span> 是特征值当且仅当 <span class="arithmatex">\(A\)</span> 奇异。</p>
+<h3 id="72">7.2 特征多项式与两种重数<a class="headerlink" href="#72" title="Permanent link">¶</a></h3>
+<div class="arithmatex">\[
+\lambda\text{ 是特征值}
+\iff A-\lambda I\text{ 有非零零空间}
+\iff A-\lambda I\text{ 奇异}
+\iff \det(A-\lambda I)=0.
+\]</div>
+<p><span class="arithmatex">\(p_A(\lambda)=\det(A-\lambda I)\)</span> 是<strong>特征多项式（characteristic polynomial）</strong>，其常数项 <span class="arithmatex">\(p_A(0)=\det A\)</span>，最高项为 <span class="arithmatex">\((-1)^n\lambda^n\)</span>。<span class="arithmatex">\(p_A(\lambda)=0\)</span> 是<strong>特征方程（characteristic equation）</strong>。若使用 <span class="arithmatex">\(q_A(\lambda)=\det(\lambda I-A)\)</span>，会整体差一个 <span class="arithmatex">\((-1)^n\)</span>，根和重数相同。写同一道题时保持一个约定。上、下三角的特征值是对角元，因为 <span class="arithmatex">\(\det(A-\lambda I)=\prod_i(a_{ii}-\lambda)\)</span>。有重复对角元就有重根，特征空间仍要单独求。<span class="arithmatex">\(A^T\)</span> 的特征多项式与 <span class="arithmatex">\(A\)</span> 一样，因为 <span class="arithmatex">\(A^T-\lambda I=(A-\lambda I)^T\)</span>。</p>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>怎么求</th>
+<th>数的是什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>代数重数（algebraic multiplicity, AM）</td>
+<td>因式中 <span class="arithmatex">\((\lambda-\lambda_0)\)</span> 的次数</td>
+<td>同一特征根出现几次</td>
+</tr>
+<tr>
+<td>几何重数（geometric multiplicity, GM）</td>
+<td><span class="arithmatex">\(\dim E_{\lambda_0}=n-\operatorname{rank}(A-\lambda_0 I)\)</span></td>
+<td>对应有几条线性无关的特征方向</td>
+</tr>
+</tbody>
+</table>
+<p>每个特征值的重数满足 <span class="arithmatex">\(1\le \mathrm{GM}\le \mathrm{AM}\)</span>。下界来自非零解。上界可以这样理解：取 <span class="arithmatex">\(E_\lambda\)</span> 的 <span class="arithmatex">\(g\)</span> 个基向量，再扩充到整个空间的一组基。在这组基下，矩阵前 <span class="arithmatex">\(g\)</span> 列都是 <span class="arithmatex">\(\lambda\mathbf e_j\)</span>，所以展开特征多项式时，这些列每列带出一个 <span class="arithmatex">\((\lambda-t)\)</span>。因子至少出现 <span class="arithmatex">\(g\)</span> 次。这个换基后的矩阵与原矩阵相似，特征多项式相同。</p>
+<p><span class="arithmatex">\(n\)</span> 阶矩阵的特征多项式在复数域上有 <span class="arithmatex">\(n\)</span> 个根（按 AM 计），有实系数也可能出现非实根。如 <span class="arithmatex">\(\begin{bmatrix}0&amp;1\\-1&amp;0\end{bmatrix}\)</span> 的多项式是 <span class="arithmatex">\(\lambda^2+1\)</span>，复根为 <span class="arithmatex">\(\pm i\)</span>，在实数域上没有特征值。题目默认按实数域讨论时只用实根。</p>
+<h3 id="73">7.3 互异特征值与求解模板<a class="headerlink" href="#73" title="Permanent link">¶</a></h3>
+<p><strong>对应互异特征值的特征向量线性无关（Eigenvectors for distinct eigenvalues are linearly independent）。</strong> 若有一条非零项数最少的线性关系 <span class="arithmatex">\(\sum_{i=1}^k c_i\mathbf v_i=0\)</span>，对它施加 <span class="arithmatex">\(A-\lambda_k I\)</span>，最后一项被消去，前面每个系数乘上非零的 <span class="arithmatex">\(\lambda_i-\lambda_k\)</span>。这样得到非零项数更少的关系，产生矛盾。更一般地，分别取若干个不同特征空间的基，合并后仍线性无关：先把关系按特征值分组，每组的和若非零就是该特征值的特征向量，互异特征值的结论迫使各组的和都为零；组内再用基向量的无关性。</p>
+<p><strong>常考题型与写法。</strong></p>
+<ol>
+<li><strong>给一个特征值求其空间。</strong> 写 <span class="arithmatex">\(A-\lambda I\)</span>，行化简，按自由变量写参数解，交一组基和维数。</li>
+<li><strong>求全部特征值和特征向量。</strong> 先因式分解 <span class="arithmatex">\(p_A(\lambda)\)</span> 并记录各根 AM，然后对每个根做上一步。若问每个根对应的<strong>一个</strong>特征向量，任选该空间的一个非零向量。若问全部，可用空间的基表示且注明排除零。</li>
+<li><strong>参数使 <span class="arithmatex">\(\dim E_\lambda=d\)</span>。</strong> 先认出 <span class="arithmatex">\(\lambda\)</span> 是否为根，再把要求改写为 <span class="arithmatex">\(\operatorname{rank}(A-\lambda I)=n-d\)</span>，追踪哪一行能消成零或哪个主元必须保留。解完参数后代回重算自由变量数。</li>
+<li><strong>找矩阵的特征值。</strong> 从原矩阵 <span class="arithmatex">\(A\)</span> 计算 <span class="arithmatex">\(p_A\)</span>，用三角结构或沿零多的行列展开。消元若用于行列式，必须跟踪换行、倍乘和含 <span class="arithmatex">\(\lambda\)</span> 的除法。直接把 <span class="arithmatex">\(A\)</span> 行化简后再读特征值会改变题目，例如 <span class="arithmatex">\([2]\)</span> 倍乘可变为 <span class="arithmatex">\([1]\)</span>，两者的特征值分别是 <span class="arithmatex">\(2\)</span>、<span class="arithmatex">\(1\)</span>。</li>
+</ol>
+<h3 id="9assignment-1152-q1">例 9｜特征方程有三个因子，逐个解回向量（Assignment 11，§5.2 Q1）<a class="headerlink" href="#9assignment-1152-q1" title="Permanent link">¶</a></h3>
+<p>取 <span class="arithmatex">\(A=\begin{bmatrix}6&amp;-2&amp;0\\0&amp;5&amp;0\\3&amp;1&amp;4\end{bmatrix}\)</span>。</p>
+<ol>
+<li><strong>Expand along column 3.</strong> Only the entry <span class="arithmatex">\(4-\lambda\)</span> contributes, so
+   $$
+   p_A(\lambda)=(4-\lambda)\begin{vmatrix}6-\lambda&amp;-2\0&amp;5-\lambda\end{vmatrix}
+   =(4-\lambda)(6-\lambda)(5-\lambda).
+   $$</li>
+<li><strong>Solve a homogeneous system for each root.</strong> Write the vector as <span class="arithmatex">\((x,y,z)^T\)</span>.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th><span class="arithmatex">\(\lambda\)</span></th>
+<th>English working from <span class="arithmatex">\((A-\lambda I)\mathbf v=0\)</span></th>
+<th>一组特征空间基</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="arithmatex">\(4\)</span></td>
+<td>Row 2 gives <span class="arithmatex">\(y=0\)</span>. Row 1 then gives <span class="arithmatex">\(x=0\)</span>, so <span class="arithmatex">\(z\)</span> is free.</td>
+<td><span class="arithmatex">\(\{(0,0,1)^T\}\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(5\)</span></td>
+<td>Row 1 gives <span class="arithmatex">\(x=2y\)</span>. Row 3 gives <span class="arithmatex">\(z=3x+y=7y\)</span>.</td>
+<td><span class="arithmatex">\(\{(2,1,7)^T\}\)</span></td>
+</tr>
+<tr>
+<td><span class="arithmatex">\(6\)</span></td>
+<td>Row 1 gives <span class="arithmatex">\(y=0\)</span>. Row 3 gives <span class="arithmatex">\(2z=3x\)</span>. Choose <span class="arithmatex">\(x=2\)</span>.</td>
+<td><span class="arithmatex">\(\{(2,0,3)^T\}\)</span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>答案</strong>　<span class="arithmatex">\(\boxed{\lambda=4,5,6}\)</span>，上表各列出的向量分别是对应特征空间的一组基。三根均为单根。</p>
+<p><strong>中文解析。</strong> 这个矩阵上下两侧都有非零元，所以先用第三列有两个零来展开，剩下的二阶才是上三角。三个特征方程共用同一个 <span class="arithmatex">\(A\)</span>，但减去的对角项不同，自由变量的位置也可能不同。对 <span class="arithmatex">\(\lambda=6\)</span>，取 <span class="arithmatex">\(x=2\)</span> 是为了让 <span class="arithmatex">\(z=\frac{3}{2}x\)</span> 变成整数；选任意其他非零倍数同样正确。</p>
+<h3 id="74-similar-matrices">7.4 相似矩阵（similar matrices）<a class="headerlink" href="#74-similar-matrices" title="Permanent link">¶</a></h3>
+<p>若 <span class="arithmatex">\(A,B\)</span> 为同阶方阵，存在可逆 <span class="arithmatex">\(P\)</span> 使</p>
+<div class="arithmatex">\[
+B=P^{-1}AP\quad\Longleftrightarrow\quad AP=PB,
+\]</div>
+<p>则称 <span class="arithmatex">\(A\)</span> 与 <span class="arithmatex">\(B\)</span> 相似（similar）。<span class="arithmatex">\(P\)</span> 将新坐标变回原坐标，<span class="arithmatex">\(A\)</span> 执行原来的变换，<span class="arithmatex">\(P^{-1}\)</span> 把输出改写为新坐标。取 <span class="arithmatex">\(P=I\)</span> 得自反性（reflexivity），把等式换写为 <span class="arithmatex">\(A=PBP^{-1}\)</span> 得对称性（symmetry），连续代入并合并换基矩阵得传递性（transitivity）。</p>
+<table>
+<thead>
+<tr>
+<th>量</th>
+<th>为什么相似矩阵有相同结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>行列式、可逆性、秩</td>
+<td><span class="arithmatex">\(\det(P^{-1})\det P=1\)</span>。左、右乘可逆矩阵保秩</td>
+</tr>
+<tr>
+<td>特征多项式、特征值及 AM</td>
+<td><span class="arithmatex">\(B-\lambda I=P^{-1}(A-\lambda I)P\)</span>，取行列式</td>
+</tr>
+<tr>
+<td>对应特征空间的维数及 GM</td>
+<td><span class="arithmatex">\(A\mathbf v=\lambda\mathbf v\Rightarrow B(P^{-1}\mathbf v)=\lambda(P^{-1}\mathbf v)\)</span>，<span class="arithmatex">\(P^{-1}\)</span> 给出空间间的双射</td>
+</tr>
+<tr>
+<td>幂的相似形式</td>
+<td><span class="arithmatex">\((P^{-1}AP)^k=P^{-1}A^kP\)</span>，中间的 <span class="arithmatex">\(PP^{-1}\)</span> 逐一消去</td>
+</tr>
+</tbody>
+</table>
+<p><strong>证明或否定相似。</strong> 证明时给出一个可逆 <span class="arithmatex">\(P\)</span> 再检查等式。否定时，任意一个必保留的量不同就足够。特征多项式相同仍可能不相似，例如 <span class="arithmatex">\(2I_2\)</span> 与 <span class="arithmatex">\(J=\begin{bmatrix}2&amp;1\\0&amp;2\end{bmatrix}\)</span> 都有 <span class="arithmatex">\((2-\lambda)^2\)</span>，但 <span class="arithmatex">\(E_2\)</span> 在前者是整个平面，在后者由 <span class="arithmatex">\(x_2=0\)</span> 得到一条直线。两者的 GM 不同。</p>
+<p><strong>Assignment 11，§5.2 Q3。</strong> 对同阶方阵 <span class="arithmatex">\(Q,R\)</span> 且 <span class="arithmatex">\(Q\)</span> 可逆，
+<span class="arithmatex">\(Q^{-1}(QR)Q=(Q^{-1}Q)RQ=RQ\)</span>，所以 <span class="arithmatex">\(\boxed{QR\text{ 与 }RQ\text{ 相似}}\)</span>。构造时选 <span class="arithmatex">\(P=Q\)</span>，左边的 <span class="arithmatex">\(Q^{-1}\)</span> 把原来最左的 <span class="arithmatex">\(Q\)</span> 消去，右边补上的 <span class="arithmatex">\(Q\)</span> 就留下来。仅凭 <span class="arithmatex">\(\det(QR)=\det(RQ)\)</span> 不足以证明相似。</p>
+<p><a id="diagonalization"></a></p>
+<h2 id="8_1">8. 对角化、构造特征向量基与矩阵幂<a class="headerlink" href="#8_1" title="Permanent link">¶</a></h2>
+<h3 id="81">8.1 对角化的三个等价视角<a class="headerlink" href="#81" title="Permanent link">¶</a></h3>
+<p>若存在可逆 <span class="arithmatex">\(P\)</span> 与对角矩阵 <span class="arithmatex">\(D\)</span> 使 <span class="arithmatex">\(A=PDP^{-1}\)</span>，则 <span class="arithmatex">\(A\)</span> <strong>可对角化（diagonalizable）</strong>。写 <span class="arithmatex">\(P=[\mathbf v_1\ \cdots\ \mathbf v_n]\)</span>、<span class="arithmatex">\(D=\operatorname{diag}(\lambda_1,\ldots,\lambda_n)\)</span>。从下式可以直接看出为什么 <span class="arithmatex">\(P\)</span> 的列和 <span class="arithmatex">\(D\)</span> 的对角元必须按同一顺序：</p>
+<div class="arithmatex">\[
+AP=PD\quad\Longleftrightarrow\quad
+[A\mathbf v_1\ \cdots\ A\mathbf v_n]
+=[\lambda_1\mathbf v_1\ \cdots\ \lambda_n\mathbf v_n].
+\]</div>
+<p><strong>对角化定理（Diagonalization Theorem）</strong>：<span class="arithmatex">\(n\)</span> 阶矩阵可对角化，当且仅当它有 <span class="arithmatex">\(n\)</span> 个线性无关的特征向量，也就是 <span class="arithmatex">\(\mathbb R^n\)</span> 有一组由 <span class="arithmatex">\(A\)</span> 的特征向量组成的基（eigenbasis）。这组基使 <span class="arithmatex">\(P\)</span> 可逆，上面等式右乘 <span class="arithmatex">\(P^{-1}\)</span> 就给出分解。反过来，若有分解，<span class="arithmatex">\(P\)</span> 已经可逆，每列都是非零特征向量，而且合起来无关。</p>
+<p>从坐标角度，设 <span class="arithmatex">\(\mathbf x=P\mathbf c\)</span>，则 <span class="arithmatex">\(A\mathbf x=AP\mathbf c=PD\mathbf c\)</span>。因此在特征向量基下，输入系数 <span class="arithmatex">\((c_1,\ldots,c_n)^T\)</span> 的第 <span class="arithmatex">\(i\)</span> 项独立变为 <span class="arithmatex">\(\lambda_i c_i\)</span>。这也解释了为什么求幂时只对 <span class="arithmatex">\(D\)</span> 的对角元做乘方。</p>
+<h3 id="82-gm">8.2 何时可对角化？什么时候必须算 GM？<a class="headerlink" href="#82-gm" title="Permanent link">¶</a></h3>
+<ul>
+<li>有 <span class="arithmatex">\(n\)</span> 个互异的实特征值 <span class="arithmatex">\(\Longrightarrow\)</span> 可在 <span class="arithmatex">\(\mathbb R\)</span> 上对角化，因为每个根取一个特征向量，就得到恰好 <span class="arithmatex">\(n\)</span> 个无关向量。</li>
+<li>有重根仍可能可对角化。若 <span class="arithmatex">\(p_A\)</span> 在所讨论的数域分解为一次因子，<span class="arithmatex">\(\sum_\lambda\mathrm{AM}_\lambda=n\)</span>。不同特征空间的基合起来无关，能选出的特征向量总数最多是 <span class="arithmatex">\(\sum_\lambda\mathrm{GM}_\lambda\)</span>。因此
+  $$
+  A\text{ 可对角化}
+  \iff \sum_{\lambda}\dim E_\lambda=n
+  \iff \text{每个 }\lambda\text{ 有 }\mathrm{GM}<em>\lambda=\mathrm{AM}</em>\lambda .
+  $$
+  最后一条等价性使用了特征多项式完全分解的前提。</li>
+<li>若特征多项式没有分解成所用数域上的一次因子，就没有足够的特征向量组成该数域上的基。例如上节的旋转矩阵在 <span class="arithmatex">\(\mathbb R\)</span> 上不可对角化，在 <span class="arithmatex">\(\mathbb C\)</span> 上有两个互异根，可以对角化。</li>
+<li>可逆性由有没有特征值 <span class="arithmatex">\(0\)</span> 决定。对角化由特征向量的独立方向数决定。<span class="arithmatex">\(\operatorname{diag}(0,1)\)</span> 奇异但已是对角矩阵；例 <span class="arithmatex">\(J=\begin{bmatrix}2&amp;1\\0&amp;2\end{bmatrix}\)</span> 可逆，但 <span class="arithmatex">\(\mathrm{GM}_2=1&lt;2\)</span>，不可对角化。</li>
+</ul>
+<p><strong>构造通式。</strong> 因式分解 <span class="arithmatex">\(p_A\)</span> 并登记 AM → 对每个根解齐次方程、登记 GM → 选出特征向量基组成 <span class="arithmatex">\(P\)</span> → 按每列对应特征值填 <span class="arithmatex">\(D\)</span> → 用 <span class="arithmatex">\(AP=PD\)</span> 逐列验算。只问能否对角化时，找到一个 GM 小于 AM 的根便可结束。只问给出的 <span class="arithmatex">\(P,D\)</span> 是否有效时，检查 <span class="arithmatex">\(D\)</span> 对角、<span class="arithmatex">\(P\)</span> 可逆和 <span class="arithmatex">\(AP=PD\)</span>。重根在 <span class="arithmatex">\(D\)</span> 中可连续出现也可分开，只需与 <span class="arithmatex">\(P\)</span> 的列对应。</p>
+<h3 id="10assignment-1152-q2">例 10｜先用秩解参数，再构造完整对角化（Assignment 11，§5.2 Q2 延伸）<a class="headerlink" href="#10assignment-1152-q2" title="Permanent link">¶</a></h3>
+<div class="arithmatex">\[
+A=\begin{bmatrix}5&amp;-3&amp;8&amp;-2\\0&amp;2&amp;h&amp;0\\0&amp;0&amp;5&amp;4\\0&amp;0&amp;0&amp;1\end{bmatrix}.
+\]</div>
+<ol>
+<li><strong>Read the eigenvalues.</strong> Since <span class="arithmatex">\(A\)</span> is upper triangular, the distinct eigenvalues are <span class="arithmatex">\(5,2,1\)</span> and their AMs are <span class="arithmatex">\(2,1,1\)</span>.</li>
+<li><strong>Find when <span class="arithmatex">\(E_5\)</span> has dimension two.</strong> For <span class="arithmatex">\(\mathbf v=(x,y,z,w)^T\)</span>, row 4 of <span class="arithmatex">\((A-5I)\mathbf v=0\)</span> gives <span class="arithmatex">\(-4w=0\)</span>. Set <span class="arithmatex">\(w=0\)</span>. Rows 1 and 2 become <span class="arithmatex">\(-3y+8z=0\)</span> and <span class="arithmatex">\(-3y+hz=0\)</span>. Subtract the first equation from the second to get <span class="arithmatex">\((h-8)z=0\)</span>.</li>
+<li><strong>Compare the two cases.</strong> If <span class="arithmatex">\(h\ne8\)</span>, then <span class="arithmatex">\(z=0\)</span> and <span class="arithmatex">\(y=0\)</span>, leaving only <span class="arithmatex">\(x\)</span> free. If <span class="arithmatex">\(h=8\)</span>, then <span class="arithmatex">\(y=\frac{8}{3} z\)</span> and both <span class="arithmatex">\(x,z\)</span> are free. Choose <span class="arithmatex">\((x,z)=(1,0)\)</span> and <span class="arithmatex">\((0,3)\)</span> in the second case.</li>
+</ol>
+<p><strong>参数答案</strong>　<span class="arithmatex">\(\boxed{h=8}\)</span> 时 <span class="arithmatex">\(\dim E_5=2\)</span>，其基可取 <span class="arithmatex">\(\{(1,0,0,0)^T,(0,8,3,0)^T\}\)</span>。另外两个特征值是实单根，故 <span class="arithmatex">\(\boxed{A\text{ 可对角化}\iff h=8}\)</span>。</p>
+<ol>
+<li><strong>Find an eigenvector for <span class="arithmatex">\(\lambda=2\)</span> at <span class="arithmatex">\(h=8\)</span>.</strong> Rows 4 and 3 of <span class="arithmatex">\((A-2I)\mathbf v=0\)</span> give <span class="arithmatex">\(w=0\)</span> and <span class="arithmatex">\(z=0\)</span>. Row 1 then gives <span class="arithmatex">\(3x-3y=0\)</span>. Choose <span class="arithmatex">\(y=1\)</span>.</li>
+<li><strong>Find an eigenvector for <span class="arithmatex">\(\lambda=1\)</span>.</strong> Row 3 of <span class="arithmatex">\((A-I)\mathbf v=0\)</span> gives <span class="arithmatex">\(4z+4w=0\)</span>, so <span class="arithmatex">\(z=-w\)</span>. Row 2 gives <span class="arithmatex">\(y=-8z=8w\)</span>. Row 1 reduces to <span class="arithmatex">\(4x-34w=0\)</span>, giving <span class="arithmatex">\(x=\frac{17}{2}w\)</span>. Choose <span class="arithmatex">\(w=2\)</span>.</li>
+<li><strong>Match the columns of <span class="arithmatex">\(P\)</span> to the entries of <span class="arithmatex">\(D\)</span>.</strong> Use the two vectors from <span class="arithmatex">\(E_5\)</span>, then the vector for <span class="arithmatex">\(2\)</span>, then the vector for <span class="arithmatex">\(1\)</span>.</li>
+</ol>
+<p><strong>对角化答案</strong></p>
+<div class="arithmatex">\[
+\boxed{
+P=\begin{bmatrix}1&amp;0&amp;1&amp;17\\0&amp;8&amp;1&amp;16\\0&amp;3&amp;0&amp;-2\\0&amp;0&amp;0&amp;2\end{bmatrix},\qquad
+D=\operatorname{diag}(5,5,2,1),\qquad A=PDP^{-1}.
+}
+\]</div>
+<p><strong>中文解析。</strong> 要让 <span class="arithmatex">\(E_5\)</span> 二维，行 4 固定 <span class="arithmatex">\(w=0\)</span> 后，剩下对 <span class="arithmatex">\((y,z)\)</span> 的两条方程必须提供同一条约束。两式的 <span class="arithmatex">\(y\)</span> 系数已经相同，相减只剩 <span class="arithmatex">\((h-8)z\)</span>，所以唯有 <span class="arithmatex">\(h=8\)</span> 时 <span class="arithmatex">\(z\)</span> 能保留为自由变量，连同一直自由的 <span class="arithmatex">\(x\)</span> 给两个独立方向。构造 <span class="arithmatex">\(P\)</span> 后可以看它的四列分别满足倍数 <span class="arithmatex">\(5,5,2,1\)</span>。例如最后一列 <span class="arithmatex">\(\mathbf v=(17,16,-2,2)^T\)</span>，乘 <span class="arithmatex">\(A\)</span> 的第一分量为 <span class="arithmatex">\(85-48-16-4=17\)</span>，与 <span class="arithmatex">\(\lambda=1\)</span> 预期一致。<span class="arithmatex">\(P\)</span> 的列来自各空间的基，合并后无关，所以验证 <span class="arithmatex">\(AP=PD\)</span> 后可以右乘 <span class="arithmatex">\(P^{-1}\)</span>。</p>
+<h3 id="83">8.3 高次幂与相似变换中的乘法顺序<a class="headerlink" href="#83" title="Permanent link">¶</a></h3>
+<div class="arithmatex">\[
+A^2=PD(P^{-1}P)DP^{-1}=PD^2P^{-1},\qquad
+A^k=P\operatorname{diag}(\lambda_1^k,\ldots,\lambda_n^k)P^{-1}\quad(k\ge1).
+\]</div>
+<p><span class="arithmatex">\(k=0\)</span> 时 <span class="arithmatex">\(A^0=D^0=I\)</span>。负整数幂要求 <span class="arithmatex">\(A\)</span> 可逆，也就是 <span class="arithmatex">\(D\)</span> 的所有对角元非零；此时 <span class="arithmatex">\(D^{-1}=\operatorname{diag}(\frac{1}{\lambda_1},\ldots,\frac{1}{\lambda_n})\)</span>。若题目只问 <span class="arithmatex">\(A^k\mathbf x\)</span>，可以先求 <span class="arithmatex">\(\mathbf c=P^{-1}\mathbf x\)</span>，把 <span class="arithmatex">\(c_i\)</span> 各乘 <span class="arithmatex">\(\lambda_i^k\)</span>，再乘 <span class="arithmatex">\(P\)</span> 回到原坐标。</p>
+<h3 id="11-53">例 11｜把幂运算留在对角矩阵上（课堂 §5.3 练习）<a class="headerlink" href="#11-53" title="Permanent link">¶</a></h3>
+<div class="arithmatex">\[
+A=\begin{bmatrix}7&amp;2\\-4&amp;1\end{bmatrix},\quad
+P=\begin{bmatrix}1&amp;1\\-1&amp;-2\end{bmatrix},\quad D=\operatorname{diag}(5,3),\quad A=PDP^{-1}.
+\]</div>
+<ol>
+<li><strong>Raise the diagonal entries.</strong> Put <span class="arithmatex">\(a=5^k\)</span>, <span class="arithmatex">\(b=3^k\)</span>, so <span class="arithmatex">\(D^k=\operatorname{diag}(a,b)\)</span>.</li>
+<li><strong>Scale the columns of <span class="arithmatex">\(P\)</span>.</strong> <span class="arithmatex">\(PD^k=\begin{bmatrix}a&amp;b\\-a&amp;-2b\end{bmatrix}\)</span>.</li>
+<li><strong>Convert back to the original coordinates.</strong> Since <span class="arithmatex">\(\det P=-1\)</span>, <span class="arithmatex">\(P^{-1}=\begin{bmatrix}2&amp;1\\-1&amp;-1\end{bmatrix}\)</span>. Multiply <span class="arithmatex">\(PD^k\)</span> by this matrix on the right.</li>
+</ol>
+<p><strong>答案</strong></p>
+<div class="arithmatex">\[
+\boxed{A^k=\begin{bmatrix}2a-b&amp;a-b\\-2a+2b&amp;-a+2b\end{bmatrix}},\qquad a=5^k,\ b=3^k.
+\]</div>
+<p><strong>中文解析。</strong> 乘 <span class="arithmatex">\(D^k\)</span> 只会缩放 <span class="arithmatex">\(P\)</span> 的对应列。最后一乘把结果转换回原坐标，因此 <span class="arithmatex">\(P^{-1}\)</span> 在最右边。把 <span class="arithmatex">\(k=1\)</span> 代回得 <span class="arithmatex">\(A\)</span>，把 <span class="arithmatex">\(k=0\)</span> 代回得 <span class="arithmatex">\(I_2\)</span>，可用来核验符号和排列。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  回到页面顶部
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="页脚" >
+        
+          
+          <a href="../midterm-review/" class="md-footer__link md-footer__link--prev" aria-label="上一页: 期中复习（L1–L8）">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                上一页
+              </span>
+              <div class="md-ellipsis">
+                期中复习（L1–L8）
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../practice-basic/" class="md-footer__link md-footer__link--next" aria-label="下一页: 基础卷 · Week 1–8">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                下一页
+              </span>
+              <div class="md-ellipsis">
+                基础卷 · Week 1–8
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      个人学习笔记，仅供自用
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top", "navigation.footer", "navigation.tracking", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/katex/katex.min.js"></script>
+      
+        <script src="../../javascripts/katex/auto-render.min.js"></script>
+      
+        <script src="../../javascripts/katex-init.js"></script>
+      
+    
+  </body>
+</html>
