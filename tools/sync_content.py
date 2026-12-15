@@ -82,6 +82,7 @@ NOTES = [
     ("MTH028-LinearAlgebra/mth028-lecture12-notes.md", "mth028/lecture12.md"),
     ("MTH028-LinearAlgebra/mth028-midterm-review-notes.md", "mth028/midterm-review.md"),
     ("MTH028-LinearAlgebra/mth028-final-review-notes.md", "mth028/final-review.md"),
+    ("MTH028-LinearAlgebra/mth028-sample-paper-detailed-solutions.md", "mth028/sample-paper-solutions.md"),
     ("MTH028-LinearAlgebra/mth028-week1-8-practice-questions.md", "mth028/practice-basic-questions.md"),
     ("MTH028-LinearAlgebra/mth028-week1-8-practice-solutions.md", "mth028/practice-basic-solutions.md"),
     ("MTH028-LinearAlgebra/mth028-week1-8-advanced-questions.md", "mth028/practice-advanced-questions.md"),
@@ -109,6 +110,16 @@ LINK_FIXES = [
     ("[分类题与解析目录](026PracticeQuiz/)", "分类题与解析目录"),
     # 站内已有的笔记：换成能点的站内链接
     ("[余子式展开](mth028-lecture10-notes-v2.md)", "[余子式展开](../lecture10/)"),
+    # 模拟卷解析：保留指向站内复习笔记的章节链接
+    ("[期末复习笔记](mth028-final-review-notes.md)", "[期末复习笔记](../final-review/)"),
+    ("[§1 消元](mth028-final-review-notes.md#systems)", "[§1 消元](../final-review/#systems)"),
+    ("[§2 张成与相关性](mth028-final-review-notes.md#vectors)", "[§2 张成与相关性](../final-review/#vectors)"),
+    ("[§3 线性变换](mth028-final-review-notes.md#transformations)", "[§3 线性变换](../final-review/#transformations)"),
+    ("[§4 矩阵](mth028-final-review-notes.md#matrices)", "[§4 矩阵](../final-review/#matrices)"),
+    ("[§5 空间与基](mth028-final-review-notes.md#spaces)", "[§5 空间与基](../final-review/#spaces)"),
+    ("[§6 行列式](mth028-final-review-notes.md#determinants)", "[§6 行列式](../final-review/#determinants)"),
+    ("[§7 特征值](mth028-final-review-notes.md#eigenvalues)", "[§7 特征值](../final-review/#eigenvalues)"),
+    ("[§8 对角化](mth028-final-review-notes.md#diagonalization)", "[§8 对角化](../final-review/#diagonalization)"),
     # 期末复习笔记：课程资料索引指向站内讲义页
     ("[§1.1](mth028-lecture1-notes-v2.md)", "[§1.1](../lecture01/)"),
     ("[§1.2](mth028-lecture2-notes-v2.md)", "[§1.2](../lecture02/)"),
@@ -205,6 +216,10 @@ def copy_notes() -> int:
         for old, new in LINK_FIXES:
             text = text.replace(old, new)
         text = degrade_dead_links(text)
+        if dst == "mth028/sample-paper-solutions.md":
+            # MkDocs requires blank lines around display math blocks.
+            text = re.sub(r"(?ms)^\$\$\n(.*?)\n\$\$$",
+                          lambda m: "\n" + m.group(0) + "\n", text)
         if not text.endswith("\n"):
             text += "\n"
         write_crlf(d, text)

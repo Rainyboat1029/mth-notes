@@ -84,6 +84,13 @@
     <span class="ncard-cta">打开 →</span>
   </a>
 
+  <a class="ncard" href="sample-paper-solutions/">
+    <span class="ncard-badge">SAMPLE PAPER</span>
+    <h3>期末模拟卷详解</h3>
+    <p>28 道题的英文解题步骤、中文详解、答案速查与考点分析，含全卷答案。</p>
+    <span class="ncard-cta">查看解析 →</span>
+  </a>
+
 </div>
 
 ## 练习
